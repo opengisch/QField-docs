@@ -92,7 +92,11 @@ Markup items behave like map features and can be inspected and updated after cre
 ## Storage, Sharing, and Printing
 
 - **File Storage Location:** Markup collections are stored automatically in WGS 84 (`EPSG:4326`) inside a `markups/` subfolder next to your project or dataset file (`<project_folder>/markups/`).
-  - For **QFieldCloud** projects, collection files are prefixed with your QFieldCloud username so each collaborator's local markups remain separate.
-  - For standalone **datasets**, collection files are prefixed with the dataset filename.
-- **Opening in QGIS:** Because collections are saved as standard `.geojson` files, you can share a collection via **Share collection** (or copy it from the `markups/` folder) and drag and drop it directly into QGIS Desktop.
+  - **QFieldCloud projects:** Collection files are prefixed with your QFieldCloud username so each collaborator's markups remain separate.
+  - **Standalone datasets:** Collection files are prefixed with the dataset filename.
+- **QFieldCloud Synchronization and Roles:** Collaborators with write permissions (Reporter, Editor, Manager, Admin) on a QFieldCloud project have their markup `.geojson` files uploaded to QFieldCloud when synchronizing or uploading changes. For users with the **Reader** role on a QFieldCloud project, markups remain stored locally on the device and **are not uploaded** to QFieldCloud.
+- **Opening in QGIS:** Because collections are saved as standard `.geojson` files, you can export a collection via **Share collection** (or copy it from the `markups/` folder) and drag and drop it directly into QGIS Desktop.
 - **Print Layouts:** Any markup collections currently visible on the map canvas are automatically included when exporting a project print layout to PDF in QField.
+
+!!! Note
+    Collaborators assigned the **Reader** role can still sketch and manage markups locally in QField even when all GIS vector layers are read-only. Because **Reader** accounts cannot upload files to QFieldCloud, use **Share collection** in the collection properties dialog (or export a PDF print layout) if you need to send your markups to other team members.
