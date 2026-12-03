@@ -80,7 +80,7 @@ When you open an individual dataset in an empty project, the basemap selected wi
 
 Once you are finished with your data collection, you can share and export your data directly from QField in various ways.
 
-1. **Through [manual cable transfer]**(../../get-started/tutorials/get-started-qfs.en.md#synchronize-from-qfield)
+1. **Through [manual cable transfer](../../get-started/tutorials/get-started-qfs.md#synchronize-from-qfield)**
 2. **Sending data directly** to third-party apps
 !![Send to...](../../assets/images/howto_sendto.png)
 3. [**As compressed file**](#send-compressed-files)
