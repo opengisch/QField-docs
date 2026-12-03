@@ -17,7 +17,7 @@ For offline cable transfer workflows, QFieldSync performs the following tasks:
 - Sets project layers to **Offline editing** by default.
 - Synchronizes changes made in the field back to the desktop project.
 
-A typical cable packaging workflow involves the following steps:
+A typical manual packaging workflow involves the following steps:
 
 !!! Workflow
     1. Create a QField package as a working copy in a separate folder.
