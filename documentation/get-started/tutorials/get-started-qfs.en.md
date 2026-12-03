@@ -10,7 +10,7 @@ tx_slug: documentation_get-started_tutorials_get-started-qfs
 is the QGIS plugin used to package your projects for QField and make them available for field collection.
 You also use this plugin to create and synchronize projects with [QFieldCloud](get-started-qfc.md).
 
-For offline cable transfer workflows, QFieldSync performs the following tasks:
+For manual project transfer, QFieldSync performs the following tasks:
 
 - Packages your project into a QField-readable format (such as a portable project directory).
 - Creates basemaps from a single raster layer or from a style defined in a map theme.
@@ -75,7 +75,7 @@ A basemap is a raster layer added as the bottom layer of the packaged project fi
 When working offline with QField, add a raster layer or configure a map theme as a basemap.
 
 !!! Note
-    The settings in this section apply only to manual cable packaging and are not used with QFieldCloud.
+    The settings in this section only apply to manual project packaging and are not used with QFieldCloud.
     For QFieldCloud projects, prepare your layers and basemaps directly in your QGIS project before synchronizing.
 
 **Area of Interest**
@@ -156,9 +156,9 @@ Once you finish configuring your project, layers, and styles, package your proje
         !![](../../assets/images/unchecked-show-package.png,90px)
         !![](../../assets/images/checked-show-package.png,150px)
 
-    3. To start working in QField, copy the entire packaged folder to your device.
+    3. To start working in QField, copy the entire project folder to your device.
        Check the [Storage section](../../fieldwork/storage.md#1-copying-projects-to-a-target-device) for directory specifications depending on your operating system (Android, iOS, Windows, macOS, or Linux).
-       Typically, the Android path looks like:
+       Typically, the Android path looks like this:
        `Android/data/ch.opengis.qfield/files/QField/Imported Projects/...`
 
 !!! Tip
