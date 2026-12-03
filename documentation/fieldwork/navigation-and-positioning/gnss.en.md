@@ -67,7 +67,7 @@ Under the **Positioning Settings**, you are able to manage and switch between yo
 
 !![](../../assets/images/saved-gnss-devices.png)
 
-Supported connection types by platform:
+The breakdown of connection types by platform:
 
 |             | :material-android: Android | :material-apple: iOS | :material-microsoft-windows: Windows | :material-linux: Linux | :material-apple: MacOS |
 |-------------|----------------------------|----------------------|--------------------------------------|------------------------|------------------------|
@@ -85,7 +85,8 @@ Supported NMEA sentences include `GGA`, `RMC`, `GSA`, `GSV`, `GST`, `VTG`, `HDG`
 
 ### External receiver log
 
-When an external receiver is selected as the active positioning device, you can enable the **Log NMEA sentences from device to file** switch to record raw NMEA streams for diagnostics.
+If you have selected an external receiver as the positioning device, you will find a switch `Log NMEA sentences from device to file`.
+If this is activated, all NMEA sentences coming from external positioning devices will be logged to a file.
 
 The logs will be placed in **[[App Directory](../../fieldwork/general/storage.md#5-qfield-app-directory)]/QField/logs**.
 
@@ -96,18 +97,25 @@ The logs will be placed in **[[App Directory](../../fieldwork/general/storage.md
 
 ## Enable NTRIP corrections
 
-If you have access to an RTK correction service, QField can act as a built-in NTRIP client and stream RTCM corrections directly to your external GNSS receiver.
+If you have access to an RTK correction service, QField can act as a in-built NTRIP client and stream RTCM corrections directly to your external GNSS receiver.
 
 !!! Workflow
     **Connecting to an NTRIP Caster**
 
-    1. Pair your external GNSS receiver (for example, via Bluetooth) and select it as your active positioning device in QField under *Settings > Positioning*.
-    2. Toggle the **Enable NTRIP** switch on.
+    1. Open the **Side Dashboard** and tap on the **3-dotted-menu (:)**
+
+    2. Tap on **Settings** and change to the **Positioning** section.
+
+    3. Click on **add** and pair with your external GNSS receiver
+
+    4. Select it as your active positioning device.
+
+    5. Toggle the **Enable NTRIP** switch on.
 
         !![](../../assets/images/GNSS_NTRIP_configuration.png, 300px)
 
-    3. Tap the **settings (gear)** button next to the NTRIP switch to open the NTRIP configuration dialog.
-    4. Select an existing preset or use **Default server**, then enter your NTRIP caster address, port, credentials, and mountpoint.
+    6. Tap the **:octicons-sliders-24:** button next to the NTRIP switch to open the NTRIP configuration dialog.
+    7. Select an existing preset or use **Default server**, then enter your NTRIP caster address, port, credentials, and mountpoint.
 
         !![NTRIP Settings](../../assets/images/GNSS_NTRIP_configuration_settings.png, 300px)
 
@@ -122,10 +130,15 @@ If you have access to an RTK correction service, QField can act as a built-in NT
 If you work across multiple regions, base stations, or RTK networks, you can save multiple **NTRIP presets** in QField and switch between them without re-entering server credentials in the field.
 
 !!! Workflow
-    1. Open *Settings > Positioning* and tap the **settings (gear)** button next to **Enable NTRIP**.
+    1. Open the **Side Dashboard** and tap on the **3-dotted-menu (:)**
+
+    2. Tap on **Settings** and change to the **Positioning** section.
+
+    3. Tap the **:octicons-sliders-24:** button next to **Enable NTRIP**.
     2. At the top of the NTRIP settings dialog, manage your saved servers under **Preset**:
         - **Add a new preset:** Tap the **Add (`+`)** button in the top-right corner, enter a unique name in the **Add Preset** dialog, and tap **OK**. Fill in the caster host, port, username, password, and mountpoint for the new preset.
-        - **Switch between presets:** Open the **Preset** combobox and select the server you want to use. QField automatically saves any edits made to the previous preset before loading the selected one.
+        - **Switch between presets:** Open the **Preset** combobox and select the server you want to use.
+        QField automatically saves any edits made to the previous preset before loading the selected one.
         - **Rename a preset:** Select a custom preset in the combobox, tap the **Rename** (:material-pencil:) button next to it, enter a new unique name, and tap **OK**.
         - **Remove a preset:** Select a custom preset in the combobox, tap the **Remove** (:material-delete:) button, and confirm deletion.
     3. Close the dialog to save your changes and connect using the selected preset.
