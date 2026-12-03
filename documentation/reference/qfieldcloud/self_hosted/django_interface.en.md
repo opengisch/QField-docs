@@ -10,311 +10,310 @@ tx_slug: documentation_reference_qfieldcloud_django_administration
 ### Adding
 
 !!! Workflow
+    1. From the homepage, scroll down to the **Core** section and select **People**.
+    2. Click **Add Person**.
 
-    1. From the homepage, scroll down to find the **Core** pages and select the **People** page.
-    2. Click on **Add Person**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_01.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_01.png,800px)
 
-    3. Fill in the required fields, including the "Username", "Password", "Email address", and any additional user information.
+    3. Fill in the required fields, including **Username**, **Password**, **Email address**, and any additional user information.
 
-    !!! Tip
+        !!! Tip
+            You can also configure the user's **Timezone** and email notification preferences for project and organization changes.
 
-        You can also set the user's "Timezone" and email notification preferences for project and organization changes.
+    4. Click **Save** to add the user. You will be redirected to the **People** page with a confirmation message.
 
-    4. Click **Save** to add the user, and you'll be redirected to the **People** page with a success message.
-     !![](../../../assets/images/self_hosted/managing_organization_django_02.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_02.png,800px)
 
-    !!! Tip
-
-        The "Password" field will show the hashed version of any password.
-        If a system administrator wants to change it, just replace the contents with the new password, QFieldCloud will handle it automatically.
+        !!! Tip
+            The **Password** field displays the hashed version of any saved password.
+            To change a user's password as a system administrator, replace the field contents with the new plain-text password and save—QFieldCloud hashes it automatically.
 
 ### Deleting
 
 !!! Workflow
-
-    1. In the **Core** pages, click on **People**.
-    2. Select the user by clicking on its **Username**.
+    1. Under the **Core** section, click **People**.
+    2. Select the user by clicking their **Username**.
     3. Click the **Delete** button.
-    !![](../../../assets/images/self_hosted/managing_organization_django_03.png,800px)
 
-    4. The screen will show you all the related objects that will be deleted.
-    Once you are sure that you wish to complete the deletion click **Yes, I'm sure**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_04.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_03.png,800px)
 
-    5. You will be redirected to the **People** Section and a message should appear at the top of the page indicating the successful deletion.
-    !![](../../../assets/images/self_hosted/managing_organization_django_05.png,800px)
+    4. Review the summary of all related objects that will be deleted, then click **Yes, I'm sure** to confirm.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_04.png,800px)
+
+    5. You will be redirected to the **People** section with a confirmation message at the top of the page.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_05.png,800px)
 
 ### Generating a Reset Password URL
 
 !!! Workflow
+    1. Open the **People** page under the **Core** section.
+    2. Click the **Username** of the user who needs a password reset link.
+    3. On the user's details page, click **Generate reset password URL**.
 
-    1. Access the **People** Page under the **Core** pages section.
-    2. Click on the "Username" of the user for whom you want to generate a new password URL.
-    3. On the user's page to find the **Generate reset password URL** option.
-    !![](../../../assets/images/self_hosted/managing_organization_django_06.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_06.png,800px)
 
-    4. The manager should send the URL to the user via email for password reset.
-    !![](../../../assets/images/self_hosted/managing_organization_django_07.png,800px)
+    4. Copy the generated URL and send it to the user so they can reset their password.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_07.png,800px)
 
 ## Managing Organizations
 
 ### Adding
 
-!!! Worflow
-
-    1. Click on **Organizations** under the **Core** section.
+!!! Workflow
+    1. Click **Organizations** under the **Core** section.
     2. Click **Add Organization**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_08.png,800px)
 
-    3. Fill in the organization details, including "Username" for the organization name, "Email address" for the admin, and select the owner from the dropdown list.
-    !![](../../../assets/images/self_hosted/managing_organization_django_09.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_08.png,800px)
 
-    4. Click **Save** to create the organization, and a success message should be shown at the top of the browser.
+    3. Fill in the organization details, including **Username** (organization name), **Email address** for the administrator, and the **Organization owner** from the dropdown list.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_09.png,800px)
+
+    4. Click **Save** to create the organization. A confirmation message appears at the top of the page.
 
 ### Deleting
 
 !!! Workflow
+    1. Click **Organizations** under the **Core** section.
+    2. Click the organization's name.
 
-    1. Click on **Organizations** under the **Core** section.
-    2. Click on the organization's name.
-    !![](../../../assets/images/self_hosted/managing_organization_django_10.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_10.png,800px)
 
-    3. Find the **Delete** button.
-    !![](../../../assets/images/self_hosted/managing_organization_django_11.png,800px)
+    3. Click the **Delete** button.
 
-    4. The screen will show you all the related objects that will be deleted.
-    Once you are sure that you wish to complete the deletion click **Yes, I'm sure**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_12.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_11.png,800px)
 
-    5.You will be redirected to the **Organization** Section and a message should appear at the top of the page indicating the successful deletion.
-    !![](../../../assets/images/self_hosted/managing_organization_django_13.png,800px)
+    4. Review all related objects that will be deleted, then click **Yes, I'm sure**.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_12.png,800px)
+
+    5. You will be redirected to the **Organizations** section with a confirmation message at the top of the page.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_13.png,800px)
 
 ### Adding Members
 
 !!! Workflow
+    1. Open the **Organizations** page and select the target organization.
+    2. Open the **Organization members** tab and click **Add another Organization member**.
 
-    1. Go to the **Organizations** page and select the organization where you want to add a new member.
-    2. Open the **Organization members** tab and click on **Add another Organization member**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_14.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_14.png,800px)
 
-    3. In the search bar, type the username of the user you want to add.
-    !![](../../../assets/images/self_hosted/managing_organization_django_15.png,800px)
+    3. Search for the username of the user you want to add.
 
-    4. After finding the user, click on the name and add them to the **Organization Members** list.
+        !![](../../../assets/images/self_hosted/managing_organization_django_15.png,800px)
 
-    5. Once all desired members are added, click on **Save**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_16.png,800px)
+    4. Select the user from the search results to add them to the **Organization members** list.
+    5. Once all desired members are added, click **Save**.
 
-    6. You will be redirected to the **Organization** page and a message indicating the Organization was changed successfully.
+        !![](../../../assets/images/self_hosted/managing_organization_django_16.png,800px)
 
-### Remove Members
+    6. You will be redirected to the **Organizations** page with a confirmation message.
 
-!!! Worfklow
+### Removing Members
 
-    1. Go to the **Organizations** page and select the organization where you want to remove one or multiple members.
+!!! Workflow
+    1. Open the **Organizations** page and select the organization from which you want to remove members.
     2. Open the **Organization members** tab.
-    3. Click on the Thrash icon for the user you want to remove.
-    !![](../../../assets/images/self_hosted/managing_organization_django_17.png,800px)
+    3. Click the trash icon next to each user you want to remove.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_17.png,800px)
 
     4. Click **Save**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_18.png,800px)
 
-    5. You will be redirected to the **Organization** page and a message indicating the Organization was changed successfully.
+        !![](../../../assets/images/self_hosted/managing_organization_django_18.png,800px)
+
+    5. You will be redirected to the **Organizations** page with a confirmation message.
 
 ### Changing Roles of Members
 
 !!! Workflow
-
-    1. Find the organization where you wish to change the role of the member.
+    1. Select the organization where you want to update a member's role.
     2. Open the **Organization members** tab.
-    3. In the "Role" field of the user, click the dropdown and choose "Member" or "Admin".
-    !![](../../../assets/images/self_hosted/managing_organization_django_19.png,800px)
+    3. In the user's **Role** dropdown, select **Member** or **Admin**.
 
-    4. Select the role you want to assign to the user and click to **Save** to updated data for the **Organization**.
-    5. You will be redirected to the **Organization** page and a message indicating the Organization was changed successfully.
+        !![](../../../assets/images/self_hosted/managing_organization_django_19.png,800px)
+
+    4. Click **Save** to apply the updated organization roles.
+    5. You will be redirected to the **Organizations** page with a confirmation message.
 
 ### Creating Teams
 
 !!! Workflow
+    1. Open **Teams** under the **Core** section.
+    2. Click **Add Team**.
 
-    1. Access the **Teams** pages under the **Core** section.
-    2. Click on **Add Team**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_20.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_20.png,800px)
 
-    3. Provide a name for the team in the "Username" field and select the organization where the team should belong.
-    !![](../../../assets/images/self_hosted/managing_organization_django_21.png,800px)
+    3. Enter a team name in the **Username** field and select the parent **Team organization**.
 
-    4. In the **Team members** section, click on **Add another Team member**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_22.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_21.png,800px)
 
-    5. Search for the team members you wish to add.
-    The people added to the Team must be members of the Team's Organization.
-    !![](../../../assets/images/self_hosted/managing_organization_django_23.png,800px)
+    4. In the **Team members** section, click **Add another Team member**.
 
-    6. Once all members are added, click **Save**.
-    7. You will be redirected to the **Teams** section and a message should appear at the top of the page indicating the successful addition of the selected members to the team.
+        !![](../../../assets/images/self_hosted/managing_organization_django_22.png,800px)
+
+    5. Search for and select the users you want to add (team members must already belong to the team's parent organization).
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_23.png,800px)
+
+    6. Click **Save**.
+    7. You will be redirected to the **Teams** section with a confirmation message.
 
 ### Deleting Teams
 
-!!! Worfklow
+!!! Workflow
+    1. Open **Teams** under the **Core** section.
+    2. Select the team you want to delete.
+    3. Click **Delete**.
 
-    1. Access the **Teams** page under the **Core** section
-    2. Find the team which you wish to delete.
-    3. Select the **Delete Team**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_24.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_24.png,800px)
 
-    3. The screen will show you all the related objects that will be deleted.
-    Once you are sure that you wish to complete the deletion click **Yes, I'm sure**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_25.png,800px)
+    4. Review all related objects that will be deleted, then click **Yes, I'm sure**.
 
-    4. You will be redirected to the **Teams** section and a message should appear at the top of the page indicating the successful deletion of the selected members.
+        !![](../../../assets/images/self_hosted/managing_organization_django_25.png,800px)
 
-### Removing Members from the Team
+    5. You will be redirected to the **Teams** section with a confirmation message.
+
+### Removing Members from a Team
 
 !!! Workflow
+    1. Open the team from which you want to remove members.
+    2. Click the trash icon next to the users you want to remove.
 
-    1. Enter the team where you want to delete users.
-    2. In the team, click on the Thrash icon for the users you want to remove.
-    !![](../../../assets/images/self_hosted/managing_organization_django_26.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_26.png,800px)
 
-    3. Click to **Save** the updated data for the **Team**.
-    4. You will be redirected to the **Teams** section and a message should appear at the top of the page indicating the successful removal of the selected members.
+    3. Click **Save** to update the team.
+    4. You will be redirected to the **Teams** section with a confirmation message.
 
 ## Managing Projects
 
 ### Creating Projects
 
-There are two ways in which you can create projects, follow either Method 1 or Method 2.
+You can create organization projects either directly in **QFieldSync** from QGIS Desktop or through the **QFieldCloud Django Admin** interface.
 
-#### Method 1: Convert a Local Project to a QFieldCloud Project
-
-!!! Workflow
-
-    1. In QGIS, access your project and open the QFieldSync plugin.
-    2. Click on **QFieldCloud Projects Overview**.
-    3. Click **Create New Project**.
-    4. Choose the first option **Convert the currently open project to a cloud project**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_28.png,800px)
-
-    5. Provide project details and select the organization.
-    6. Click **Create**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_29.png,800px)
-
-    7. Once completed, click **Ok**.
-    8. The project will be listed in the **QFieldCloud Projects Overview**.
-    9. In the Admin view, navigate to the **Projects** and inspect the project's information.
-
-#### Method 2: Creating an Empty Project
-
-You can create Empty projects by using QFieldSync or directly in QFieldCloud.
-
-**2.1. Creating an empty project QFieldCloud method**
+#### Method 1: Creating a Project via QFieldSync
 
 !!! Workflow
+    1. In QGIS, open the QFieldSync plugin and open **QFieldCloud Projects Overview**.
+    2. Click the **Create New Project** button at the bottom left.
 
-    1. Go to the **Projects** Page and click on **Add Project**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_30.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_37.png,800px)
 
-    2. Fill in the project details and select an organization as the owner.
-    3. Click to **Save** the updated data for the project.
-    !![](../../../assets/images/self_hosted/managing_organization_django_31.png,800px)
+    3. Review the **Create a new cloud project** introduction screen and click **Next**.
 
-    4. In QGIS use QFieldSync to access the **QFieldCloud Projects Overview**.
-    5. Select the newly created project and synchronize it.
-    6. Choose the path for storing the project files and complete the synchronization.
-    !![](../../../assets/images/self_hosted/managing_organization_django_34.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_38.png,800px)
 
-    7. Click **Ok**.
-    8. Edit the project in an external file browser.
-    9. Paste the necessary project files into the folder.
-    10. Return to QFieldSync and complete the synchronization.
-    !![](../../../assets/images/self_hosted/managing_organization_django_35.png,800px)
+    4. Enter the **Project name**, select the target **Organization** as the **Owner**, and optionally add a **Description**.
 
-    11. Once finished, inspect the files in the project.
-    !![](../../../assets/images/self_hosted/managing_organization_django_36.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_39.png,800px)
 
-**2.2. Creating an empty project QFieldSync Method**
+    5. For **Local Directory**, select an existing local project folder (containing all project datasets with a single `.qgs` or `.qgz` file at its root) or choose an empty folder, then click **Create**.
+    6. If you selected an empty folder, copy your QGIS project file (`.qgs`/`.qgz`) and supporting datasets into that folder.
+    7. Return to QFieldSync, click **Synchronize**, and push the local files to QFieldCloud.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_40.png,800px)
+
+    8. In QFieldCloud Django Admin, open **Projects** to inspect the newly created project and its uploaded files.
+
+!!! Note
+    The QGIS project must be saved as a `.qgs` or `.qgz` file on disk (database-stored QGIS projects are not supported), and the selected local directory must contain no more than one QGIS project file at its root.
+
+#### Method 2: Creating a Project via QFieldCloud Admin
 
 !!! Workflow
+    1. In QFieldCloud Django Admin, open the **Projects** page and click **Add Project**.
 
-    1. In QGIS and the QFieldSync plugin, go to the **QFieldCloud Projects Overview.**
-    2. Click the **Create New Project** button.
-    !![](../../../assets/images/self_hosted/managing_organization_django_37.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_30.png,800px)
 
-    3. Select **Create a new empty QFieldCloud project** and click **Next**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_38.png,800px)
+    2. Fill in the project details and select an organization as the **Owner**.
+    3. Click **Save** to create the empty cloud project.
 
-    4. Fill in the project name and select the organization as the project owner.
-    !![](../../../assets/images/self_hosted/managing_organization_django_39.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_31.png,800px)
 
-    5. For the **Local Directory**, you can select an existing project or an empty folder, then click the **Create** button.
-    6. If you choose an empty folder, copy the project files into it.
-    7. Go back to QFieldSync and finish the synchronization.
-    !![](../../../assets/images/self_hosted/managing_organization_django_40.png,800px)
+    4. In QGIS, open **QFieldCloud Projects Overview** via QFieldSync.
+    5. Select the newly created project and click **Synchronize**.
+    6. Choose a local directory path to store the project files and click **Next** / **Ok** to link the folder.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_34.png,800px)
+
+    7. Open the selected local directory in your file browser and copy your `.qgs`/`.qgz` project file and datasets into it.
+    8. Return to QFieldSync and run **Synchronize** to upload the project files to QFieldCloud.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_35.png,800px)
+
+    9. Once synchronization finishes, inspect the uploaded files on the project page in QFieldCloud Admin.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_36.png,800px)
 
 ### Deleting Projects
 
 !!! Workflow
-
-    1. Enter to the **Projects** Section in QFieldCloud Admin.
+    1. Open the **Projects** section in QFieldCloud Admin.
     2. Select the project you want to delete and click **Delete**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_41.png,800px)
 
-    3. The screen will show you all the related objects that will be deleted.
-    Once you are sure that you wish to complete the deletion click **Yes, I'm sure**
-    !![](../../../assets/images/self_hosted/managing_organization_django_42.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_41.png,800px)
+
+    3. Review all related objects that will be deleted, then click **Yes, I'm sure**.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_42.png,800px)
 
 ### Adding Project Collaborators
 
 !!! Workflow
+    1. Open the project in QFieldCloud Admin, switch to the **Project collaborators** tab, and click **Add another Project collaborator**.
+    2. Search for the user or team you want to add.
+    3. Assign the appropriate [permission role](../../../get-started/tutorials/permissions.md) from the dropdown.
 
-    1. Enter the project and access the **Project collaborators** tab, click **Add another Project collaborator**.
-    2. Search for the user or team you wish to add.
-    3. Assign the corresponding [permissions](../../../get-started/tutorials/permissions.md) roles to the different users.
         !![](../../../assets/images/self_hosted/managing_organization_django_43.png,800px)
+
     4. Click **Save**.
-    5. You will be redirected to the **Collaborator** section and a message should appear at the top of the page indicating the successful addition of the selected project collaborators
+    5. You will be redirected with a confirmation message indicating the collaborators were added.
 
 ### Changing Roles of Collaborators
 
 !!! Workflow
+    1. Open the project and navigate to the **Project collaborators** tab.
+    2. Select the new role for the collaborator from the **Role** dropdown.
 
-    1. Enter the project and access the **Project collaborators** section.
-    2. Change the roles of collaborators by selecting the desired role from the dropdown.
-    !![](../../../assets/images/self_hosted/managing_organization_django_44.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_44.png,800px)
 
-    4. Click **Save**.
-    5. You will be redirected to the **Project** section and a message should appear at the top of the page indicating the successful Role change of the selected members
+    3. Click **Save**.
+    4. You will be redirected to the **Projects** section with a confirmation message.
 
 ### Making and Reviewing Changes
 
 !!! Workflow
+    1. Open the **Deltas** section under the **Core** pages in QFieldCloud Admin.
 
-    1. Enter to **Deltas** section in the **Core** pages.
-    !![](../../../assets/images/self_hosted/managing_organization_django_45.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_45.png,800px)
 
-    2. Click on the delta you want to inspect.
-    You will see the content in JSON format, showing the corresponding changes.
-    !![](../../../assets/images/self_hosted/managing_organization_django_46.png,800px)
+    2. Click a delta entry to inspect its JSON payload and status details.
 
-    3. In QGIS and the QFieldSync plugin, synchronize the current cloud project changes.
-    4. Once the synchronization is complete, check the changes downloaded from QFieldCloud in the **Attribute table** of the layers and attachments folders.
+        !![](../../../assets/images/self_hosted/managing_organization_django_46.png,800px)
 
-### Managing PostGIS secrets
+    3. In QGIS, use QFieldSync to synchronize the cloud project changes.
+    4. Once synchronization completes, verify the downloaded edits in the layer **Attribute Table** and local attachment folders.
+
+### Managing PostGIS Secrets
 
 !!! Workflow
-
-    1. In **Projects**, select the project.
+    1. Under **Projects**, select the target project.
     2. Open the **Secrets** tab.
-    !![](../../../assets/images/self_hosted/managing_organization_django_47.png,800px)
 
-    3. Click on **Add Secret**.
-    !![](../../../assets/images/self_hosted/managing_organization_django_48.png,800px)
+        !![](../../../assets/images/self_hosted/managing_organization_django_47.png,800px)
 
-    4. Fill in the **Name** of the secret (this should be in all uppercase). In the "Type" field, choose "pg_service" from the dropdown list.
-    5. Fill the "Value" field with the credentials of the `pg_service` connection established on the layers.
-    !![](../../../assets/images/self_hosted/managing_organization_django_49.png,800px)
+    3. Click **Add Secret**.
 
-    6. Click to **Save** the updated data for the project.
-    7. You will be redirected to the "Secrets" page with a success message.
+        !![](../../../assets/images/self_hosted/managing_organization_django_48.png,800px)
+
+    4. Enter the secret **Name** in uppercase letters and select `pg_service` from the **Type** dropdown.
+    5. Paste the `pg_service` connection definition matching your project's PostGIS layers into the **Value** field.
+
+        !![](../../../assets/images/self_hosted/managing_organization_django_49.png,800px)
+
+    6. Click **Save**.
+    7. You will be redirected to the **Secrets** page with a confirmation message.
