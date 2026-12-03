@@ -161,8 +161,6 @@ Once you finish configuring your project, layers, and styles, package your proje
        Typically, the Android path looks like this:
        `Android/data/ch.opengis.qfield/files/QField/Imported Projects/...`
 
-!!! Tip
-    Save your QGIS project as a `.qgs` or `.qgz` file using the standard **Save As...** command in QGIS, as you will re-open this desktop project later to synchronize field changes.
 
 ## Synchronize from QField
 
