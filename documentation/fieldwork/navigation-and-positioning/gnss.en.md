@@ -27,8 +27,7 @@ A shaded circle around your current position indicates the precision as reported
 ## Positioning settings
 
 !!! Workflow
-
-    **To access the Positioning Settings**
+    **Accessing the Positioning Settings**
 
     1. Open the **Side Dashboard** and click on the **3-dotted menu**
     2. Tap on **Settings** and switch to the *Positioning* tab
@@ -56,20 +55,19 @@ This means, that you define how many times you have to add a point before it is 
 - **Antenna Correction:** If you are working with an antenna, you can add the height and QField will automatically subtract that value.
 - **Vertical Grid Shift:** You can correct for the altitude if you have been given a vertical grid shift file so that QField can calculate the orthometric height.
 [here](../../how-to/navigation-and-positioning/gnss.md#altitude-correction-vertical-grid-shift)
-!!! Note
 
-    If the ***Enable accuracy requirement*** setting is activated, you will not be able to collect new measurements with the coordinate cursor locked to the current position with an accuracy value which is bad (red).
+!!! Note
+    If **Enable accuracy requirement** is activated, QField blocks collecting new vertices while the coordinate cursor is locked to your GNSS position and the reported accuracy is poor (red).
 
 ## Using an external GNSS receiver
 
-QField supports connecting to external GNSS positioning devices via NMEA streams through Bluetooth, TCP,
-or UDP connections.
+QField supports connecting to external GNSS positioning receivers via NMEA streams over Bluetooth, TCP, UDP, or serial port connections.
 
 Under the **Positioning Settings**, you are able to manage and switch between your internal and saved external GNSS devices.
 
 !![](../../assets/images/saved-gnss-devices.png)
 
-The breakdown of connections supported by platform is as follows:
+The breakdown of connection types by platform:
 
 |             | :material-android: Android | :material-apple: iOS | :material-microsoft-windows: Windows | :material-linux: Linux | :material-apple: MacOS |
 |-------------|----------------------------|----------------------|--------------------------------------|------------------------|------------------------|
@@ -78,13 +76,12 @@ The breakdown of connections supported by platform is as follows:
 | UDP         | :material-check:           | :material-check:     | :material-check:                     | :material-check:       | :material-check:       |
 | Serial port | :material-check:           |                      | :material-check:                     | :material-check:       | :material-check:       |
 
-*(\*) Bluetooth support on Windows occurs through the virtual serial port automatically
-created by the operating system when it connects to the GNSS device.*
+*(\*) Bluetooth support on Windows operates through the virtual serial (COM) port automatically created by the operating system when paired with a Bluetooth GNSS device.*
 
-The NMEA sentences currently supported are GGA, RMC, GSA, GSV, GST, VTG, HDG and HDT.
+Supported NMEA sentences include `GGA`, `RMC`, `GSA`, `GSV`, `GST`, `VTG`, `HDG`, and `HDT`.
 
-!!! note
-    Make sure no other app like mock location providers are using the same connection.
+!!! Note
+    Ensure no other application (such as a third-party mock location provider) is simultaneously connected to the same receiver stream.
 
 ### External receiver log
 
@@ -95,77 +92,102 @@ The logs will be placed in **[[App Directory](../../fieldwork/general/storage.md
 
 !![](../../assets/images/external_receiver_log.png,250px)
 
-!!! note
-    Be aware that if the log is always turned on, it will fill up all the storage.
+!!! Note
+    Disable NMEA logging once troubleshooting is complete so log files do not fill up your device storage.
 
 ## Enable NTRIP corrections
 
-If you have access to an RTK Service, QField can act as an RTK Client if you add the essential information under the settings.
+If you have access to an RTK correction service, QField can act as a in-built NTRIP client and stream RTCM corrections directly to your external GNSS receiver.
 
 !!! Workflow
+    **Connecting to an NTRIP Caster**
 
-    **Connect to external GPS Device**
+    1. Open the **Side Dashboard** and tap on the **:material-dots-vertical:**
 
-    1. Enable Bluetooth and connect to your external GPS Device
-    2. In QField connect to that antenna by adding it to your selection of positioning devices.
-    3. Once connected, toggle the switch.
-    !![](../../assets/images/GNSS_NTRIP_configuration.png, 300px)
-    4. Click on the settings button next to the switch and add your NTRIP Service information.
-    !![NTRIP Settings](../../assets/images/GNSS_NTRIP_configuration_settings.png, 300px)
-    5. Once added click on the arrow and ensure that the NTRIP correction is working as expected (indicated by incoming and outgoing arrows).
-    !![RTK connected](../../assets/images/GNSS_NTRIP_configuration_inuse.png, 300px)
+    2. Tap on **Settings** and change to the **Positioning** section.
 
-    **NOTE**: If you enable your position information in the settings you can see the established connection.
+    3. Click on **add** and pair with your external GNSS receiver
+
+    4. Select it as your active positioning device.
+
+    5. Tap the **:octicons-sliders-24:** button next to the NTRIP switch to open the configuration dialog.
+    6. Select an existing preset or use **Default server**, then enter your NTRIP caster address, port, credentials, and mountpoint.
+
+        !![NTRIP Settings](../../assets/images/GNSS_NTRIP_configuration_settings.png, 300px)
+
+    7. Close the dialog to apply the settings **Enable the NTRIP switch** and verify that the status label under states `Connected to default server` (or `Connected to '<Preset Name>'`), accompanied by incoming and outgoing data transfer indicators.
+
+        !![RTK connected](../../assets/images/GNSS_NTRIP_configuration_inuse.png, 300px)
+
+    **Note:** Enabling **Show position information** lets you confirm your live RTK fix quality (such as `Fixed RTK` or `Float RTK`) directly on the map canvas.
+
+### Managing NTRIP presets
+
+If you work across multiple regions, base stations, or RTK networks, you can save multiple **NTRIP presets** in QField and switch between them without re-entering server credentials in the field.
+
+!!! Workflow
+    1. Open the **Side Dashboard** and tap on the **:material-dots-vertical:**
+    2. Tap on **Settings** and change to the **Positioning** section.
+    3. Tap the **:octicons-sliders-24:** button next to **Enable NTRIP**.
+    4. At the top of the NTRIP settings dialog, you can manage your saved servers under **Preset**:
+        - **Add a new preset:** Tap the **Add (`+`)** button in the top-right corner, enter a unique name in the **Add Preset** dialog, and tap **OK**. Fill in the caster host, port, username, password, and mountpoint for the new preset.
+        - **Switch between presets:** Open the **Preset** combobox and select the server you want to use.
+        QField automatically saves any edits made to the previous preset before loading the selected one.
+        - **Rename a preset:** Select a custom preset in the combobox, tap the **Rename** (:material-pencil:) button next to it, enter a new unique name, and tap **OK**.
+        - **Remove a preset:** Select a custom preset in the combobox, tap the **Remove** (:material-delete:) button, and confirm deletion.
+    5. Close the dialog and toggle the NTRIP switch on to connect using the selected preset.
+
+!![Managing multiple NTRIP presets in QField](../../assets/images/gnss_ntrip_presets.png, 300px)
+
+!!! Note
+    - Edits to host, port, credentials, or mountpoints are automatically saved to the active preset whenever you switch presets or close the NTRIP settings dialog.
+    - Preset names must be unique and cannot be blank.
+    - The built-in **Default server** preset (first entry in the list) can be edited at any time, but cannot be renamed or removed.
 
 ## Antenna height compensation
 
-The height of the antenna pole in use can be defined in the settings.
-Any measured altitude will be corrected by this value.
+Define the height of your survey antenna pole in *Settings > Positioning*.
+QField automatically subtracts this height from all GNSS altitude measurements.
 
 ## Altitude correction / vertical grid shift
 
-Altitude values can be corrected with vertical grid shift files to calculate orthometric height.
+Correct ellipsoidal GNSS heights to orthometric heights using vertical grid shift files.
 
-You have to copy the **vertical grid shift files** to your QField app folder **[[App Directory]](../../fieldwork/general/storage.md#5-qfield-app-directory)/QField/proj**. Once it is placed there, it will be available in QField in the **Positioning settings** under the dropdown menu **Vertical grid shift in use**.
+Copy your **vertical grid shift files** into **[[App Directory]](../../fieldwork/general/storage.md#5-qfield-app-directory)/QField/proj**. Once placed there, the files appear in *Settings > Positioning* under the **Vertical grid shift in use** dropdown menu.
 
-The formats currently supported are:
+Supported grid formats include:
 
-- GeoTIFF (.tif, .tiff)
-- NOAA Vertical Datum (.gtx)
-- NTv2 Datum Grid Shift (.gsb)
-- Natural Resources Canada's Geoid (.byn)
+- GeoTIFF (`.tif`, `.tiff`)
+- NOAA Vertical Datum (`.gtx`)
+- NTv2 Datum Grid Shift (`.gsb`)
+- Natural Resources Canada's Geoid (`.byn`)
 
 !!! Workflow
+    1. Copy the vertical grid shift file into `[App Directory]/QField/proj` on your device.
+    2. Open the **Side Dashboard**, tap the **:material-dots-vertical:**, and navigate to *Settings > Positioning*.
+    3. Select your grid file under **Vertical grid shift in use**.
 
-    1. Copy the `vertical shift grid` file to the directory **[[App Directory]](../../fieldwork/general/storage.md#5-qfield-app-directory)/QField/proj** on your mobile device.
-
-    2. Open the **Side Dashboard**
-    3. Tap on the **3-dotted menu (⋮)** and direct to *Settings* > *Positioning*
         !![](../../assets/images/vertical_grid_selection_in_qfield_settings.png,450px)
-    4. Enable your GNSS device.
-    It will directly center to your current location once the **positioning information** is available.
 
-    5. Change to **Digitize Mode** and press on the **Crosshair** - the cross in the center means it is using GNSS positioning.
+    4. Enable your GNSS receiver so QField centers on your live position once a fix is acquired.
+    5. Switch to **Digitize Mode** and tap the **Position** button to lock the crosshair to your GNSS location.
+
         ![type:video](../../assets/videos/gnss_use.mp4)
 
-    6. Long-press on the **Crosshair** to open the **Position Settings Menu**.
-        Inside the menu you can turn on the **Show position information** which will show the current coordinates that are reprojected into the CRS of your project along with the precision information.
+    6. Long-press the **Position** button to open the **Positioning Menu** and toggle **Show position information** to display live coordinates (reprojected to your project CRS) and accuracy metrics.
+
         !![](../../assets/images/positioning-menu.png,700px)
 
-
-    !!! note
-        If you see WGS 84 lat/lon information instead of information in your project CRS, you probably have no signal yet.
+    !!! Note
+        If you see WGS 84 latitude/longitude values instead of coordinates in your project CRS, your receiver likely has not acquired a valid satellite fix yet.
 
 ## Positioning variables
 
-You can get the positioning information both of your internal and external device by specifically configuring your attribute form.
-
-Have a look [here](../../how-to/navigation-and-positioning/gnss.md#positioning-variables) if you want to know how this is configured in QGIS.
+Capture internal or external GNSS sensor metadata automatically in feature attributes using QField expression variables.
+Refer to the [QGIS GNSS Configuration Guide](../../how-to/navigation-and-positioning/gnss.md#positioning-variables) to set up positioning variables in your attribute forms.
 
 ## Mock location
 :material-tablet: Fieldwork
 
-It is possible to provide a mock location via a separate android app to
-QField. There are several options for this, one of them is [Android NTRIP Client](https://play.google.com/store/apps/details?id=com.lefebure.ntripclient).
-
-To use this you have to [enable mock locations on your Android device](https://www.youtube.com/watch?v=v1eRHmMiRJQ).
+On Android, you can feed external positioning streams into QField via a third-party mock location app such as [Android NTRIP Client](https://play.google.com/store/apps/details?id=com.lefebure.ntripclient).
+To use this workflow, first [enable mock locations in Android Developer Options](https://www.youtube.com/watch?v=v1eRHmMiRJQ).<!-- markdown-link-check-disable-line -->
