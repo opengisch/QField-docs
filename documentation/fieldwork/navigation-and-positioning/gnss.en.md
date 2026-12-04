@@ -102,7 +102,7 @@ If you have access to an RTK correction service, QField can act as a in-built NT
 !!! Workflow
     **Connecting to an NTRIP Caster**
 
-    1. Open the **Side Dashboard** and tap on the **3-dotted-menu (:)**
+    1. Open the **Side Dashboard** and tap on the **:material-dots-vertical:**
 
     2. Tap on **Settings** and change to the **Positioning** section.
 
@@ -110,16 +110,12 @@ If you have access to an RTK correction service, QField can act as a in-built NT
 
     4. Select it as your active positioning device.
 
-    5. Toggle the **Enable NTRIP** switch on.
-
-        !![](../../assets/images/GNSS_NTRIP_configuration.png, 300px)
-
-    6. Tap the **:octicons-sliders-24:** button next to the NTRIP switch to open the NTRIP configuration dialog.
-    7. Select an existing preset or use **Default server**, then enter your NTRIP caster address, port, credentials, and mountpoint.
+    5. Tap the **:octicons-sliders-24:** button next to the NTRIP switch to open the configuration dialog.
+    6. Select an existing preset or use **Default server**, then enter your NTRIP caster address, port, credentials, and mountpoint.
 
         !![NTRIP Settings](../../assets/images/GNSS_NTRIP_configuration_settings.png, 300px)
 
-    5. Close the dialog to apply the settings and verify that the status label under **Enable NTRIP** reports `Connected to default server` (or `Connected to '<Preset Name>'`), accompanied by incoming and outgoing data transfer indicators.
+    8. Close the dialog to apply the settings **Enable the NTRIP switch** and verify that the status label under states `Connected to default server` (or `Connected to '<Preset Name>'`), accompanied by incoming and outgoing data transfer indicators.
 
         !![RTK connected](../../assets/images/GNSS_NTRIP_configuration_inuse.png, 300px)
 
@@ -130,18 +126,18 @@ If you have access to an RTK correction service, QField can act as a in-built NT
 If you work across multiple regions, base stations, or RTK networks, you can save multiple **NTRIP presets** in QField and switch between them without re-entering server credentials in the field.
 
 !!! Workflow
-    1. Open the **Side Dashboard** and tap on the **3-dotted-menu (:)**
+    1. Open the **Side Dashboard** and tap on the **:material-dots-vertical:**
 
     2. Tap on **Settings** and change to the **Positioning** section.
 
     3. Tap the **:octicons-sliders-24:** button next to **Enable NTRIP**.
-    2. At the top of the NTRIP settings dialog, manage your saved servers under **Preset**:
+    2. At the top of the NTRIP settings dialog, you can manage your saved servers under **Preset**:
         - **Add a new preset:** Tap the **Add (`+`)** button in the top-right corner, enter a unique name in the **Add Preset** dialog, and tap **OK**. Fill in the caster host, port, username, password, and mountpoint for the new preset.
         - **Switch between presets:** Open the **Preset** combobox and select the server you want to use.
         QField automatically saves any edits made to the previous preset before loading the selected one.
         - **Rename a preset:** Select a custom preset in the combobox, tap the **Rename** (:material-pencil:) button next to it, enter a new unique name, and tap **OK**.
         - **Remove a preset:** Select a custom preset in the combobox, tap the **Remove** (:material-delete:) button, and confirm deletion.
-    3. Close the dialog to save your changes and connect using the selected preset.
+    3. Close the dialog and toggle the NTRIP switch on to connect using the selected preset.
 
 !![Managing multiple NTRIP presets in QField](../../assets/images/gnss_ntrip_presets.png, 300px)
 
@@ -170,7 +166,7 @@ Supported grid formats include:
 
 !!! Workflow
     1. Copy the vertical grid shift file into `[App Directory]/QField/proj` on your device.
-    2. Open the **Side Dashboard**, tap the **3-dotted menu (⋮)**, and navigate to *Settings > Positioning*.
+    2. Open the **Side Dashboard**, tap the **:material-dots-vertical:**, and navigate to *Settings > Positioning*.
     3. Select your grid file under **Vertical grid shift in use**.
 
         !![](../../assets/images/vertical_grid_selection_in_qfield_settings.png,450px)
