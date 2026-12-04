@@ -63,22 +63,9 @@ You can configure hardware and touch shortcuts to speed up your field data colle
 
 ### Attribute Form
 
-After finishing a geometry, the feature attribute form opens so you can populate attribute fields using the widgets configured in your [QGIS project](../../how-to/project-setup/attributes-form.md).
+After finishing a geometry, the attribute form opens and you can populate the prepared forms.
 
-#### Entering Values with Specialized Form Widgets
-
-Depending on how the project was prepared in QGIS, QField renders touch-friendly input controls tailored to each field:
-
-- **Range Widget (Spinbox, Slider, and Dial):** Numeric range fields display as a text spinbox, a horizontal slider, or a circular **Dial**. In **Dial** mode (ideal for bearings, azimuths such as `0°`–`359°`, or bounded measurements), drag the circular handle around the track or tap and hold the `-` and `+` buttons to step through values while viewing the current value, unit suffix, and valid `min – max` range inside the dial.
-
-- **Color Widget and Project Colors:** Tap a color field to open QField's color picker, which includes quick-select swatches for any custom **Project Colors** defined in the QGIS project alongside full custom color selection.
-
-    !![Range widget in Dial mode](../../assets/images/attribute-form-range-dial.png,800px)
-
-- **Unique Values Widget:** Presents a dropdown list of every distinct non-null value already recorded in that attribute field across the layer, or lets you tap the search icon to filter values in a searchable popup. When the widget is configured as **Editable** in QGIS, you can also type a new custom value directly into the field with inline auto-completion.
-
-    <!-- !![Unique Values widget in QField](../../assets/images/attribute-form-unique-values.png,300px) -->
-
+See [here](../../how-to/project-setup/attributes-form.md) how to configure your attribute forms.
 
 #### Add Values Using QR Codes and Barcodes
 
