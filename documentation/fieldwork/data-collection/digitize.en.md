@@ -63,7 +63,9 @@ You can configure hardware and touch shortcuts to speed up your field data colle
 
 ### Attribute Form
 
-After finishing a geometry, the feature attribute form opens so you can populate attribute fields.
+After finishing a geometry, the attribute form opens and you can populate the prepared forms.
+
+See [here](../../how-to/project-setup/attributes-form.md) how to configure your attribute forms.
 
 #### Add Values Using QR Codes and Barcodes
 
