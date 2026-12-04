@@ -115,7 +115,7 @@ If you have access to an RTK correction service, QField can act as a in-built NT
 
         !![NTRIP Settings](../../assets/images/GNSS_NTRIP_configuration_settings.png, 300px)
 
-    8. Close the dialog to apply the settings **Enable the NTRIP switch** and verify that the status label under states `Connected to default server` (or `Connected to '<Preset Name>'`), accompanied by incoming and outgoing data transfer indicators.
+    7. Close the dialog to apply the settings **Enable the NTRIP switch** and verify that the status label under states `Connected to default server` (or `Connected to '<Preset Name>'`), accompanied by incoming and outgoing data transfer indicators.
 
         !![RTK connected](../../assets/images/GNSS_NTRIP_configuration_inuse.png, 300px)
 
@@ -127,17 +127,15 @@ If you work across multiple regions, base stations, or RTK networks, you can sav
 
 !!! Workflow
     1. Open the **Side Dashboard** and tap on the **:material-dots-vertical:**
-
     2. Tap on **Settings** and change to the **Positioning** section.
-
     3. Tap the **:octicons-sliders-24:** button next to **Enable NTRIP**.
-    2. At the top of the NTRIP settings dialog, you can manage your saved servers under **Preset**:
+    4. At the top of the NTRIP settings dialog, you can manage your saved servers under **Preset**:
         - **Add a new preset:** Tap the **Add (`+`)** button in the top-right corner, enter a unique name in the **Add Preset** dialog, and tap **OK**. Fill in the caster host, port, username, password, and mountpoint for the new preset.
         - **Switch between presets:** Open the **Preset** combobox and select the server you want to use.
         QField automatically saves any edits made to the previous preset before loading the selected one.
         - **Rename a preset:** Select a custom preset in the combobox, tap the **Rename** (:material-pencil:) button next to it, enter a new unique name, and tap **OK**.
         - **Remove a preset:** Select a custom preset in the combobox, tap the **Remove** (:material-delete:) button, and confirm deletion.
-    3. Close the dialog and toggle the NTRIP switch on to connect using the selected preset.
+    5. Close the dialog and toggle the NTRIP switch on to connect using the selected preset.
 
 !![Managing multiple NTRIP presets in QField](../../assets/images/gnss_ntrip_presets.png, 300px)
 
