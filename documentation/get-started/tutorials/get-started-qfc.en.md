@@ -23,17 +23,17 @@ You can manage teams, collaborate within organizations, assign different editing
 Once registered, your personal QFieldCloud landing page will show all the projects that you have access to in the center of the window.
 In case that you have many projects, you can search in the search bar at the top of the page.
 
+!!! Tip
+    In the project overview page, the two names indicate the project "Owner" and the project "Name".
+
+!![QFieldCloud projects overview](../../assets/images/overview_projects_qfcloud.png, 800px)
+
 It is also possible to create a new empty project from this menu.
 All further configuration of that project, however, needs to be done inside QGIS.
 Under your profile name, you are able to edit and manage your account details and get an overview of what organizations you are a member of, as well as what collaborations you have.
 Finally, once you have subscribed to a [QFieldCloud subscription plan](https://qfield.cloud/pricing), you can manage it from here.
 
 Before getting started, familiarize yourself with the [basic concepts](../tutorials/concepts.md) of QFieldCloud.
-
-!!! Tip
-    In the project overview page, the two names indicate the project "Owner" and the project "Name".
-
-!![QFieldCloud projects overview](../../assets/images/overview_projects_qfcloud.png, 800px)
 
 ### Filtering projects
 
@@ -157,6 +157,7 @@ Once your project is configured in QGIS, upload it to QFieldCloud:
 !!! Workflow
     1. Click the <span style="color:blue"> :material-cloud: </span> with arrows in the QFieldSync toolbar.
     2. Select your preferred upload method:
+    !![](../../assets/images/get-started-upload-action.png,350px)
         - **The Local file:** Replaces your cloud file with the new local version of the project.
           When working with GeoPackages, the cloud file version is replaced by your local file version.
         - **The Cloud file:** Amends your local datasets and replaces your local project file with the current cloud version.
@@ -169,8 +170,6 @@ When you are ready for fieldwork, set up QField on your mobile device.
 
 !!! Workflow
 
-    :material-tablet: Fieldwork
-
     1. Download and install the latest version of QField from the Google Play Store, Apple App Store, or [download the latest release](https://github.com/opengisch/QField/releases) for Windows, Linux, or macOS.
     2. Navigate to **Cloud Projects** and log in to your QFieldCloud account on your mobile device.
         !![Welcome](../../assets/images/getting_started_splashscreen.png,250px)
@@ -181,8 +180,10 @@ When you are ready for fieldwork, set up QField on your mobile device.
 ### Advanced project searching and filtering
 :material-tablet: Fieldwork
 
-To manage a large number of projects, QField features a search-and-filter panel directly on the QFieldCloud projects screen.
-The **Filter** button is located to the right of the project search bar.
+QField features a search-and-filter panel directly on the QFieldCloud projects screen.
+When tapping the **:octicons-sliders-24:** at the top of the screen you can search among the projects that are available to you.
+
+!![](../../assets/images/get-started-advanced-filtering.png,300px)
 
 #### 1. Predefined filter presets
 
@@ -204,7 +205,7 @@ Refine your project search using the form fields in the filter pane:
 
 #### 3. Power-User search syntax
 
-The main search bar allows users to type advanced filter parameters directly using key-value syntax.
+The main search bar :material-magnify: allows users to type advanced filter parameters directly using key-value syntax.
 Key parameters are dynamically recognized and highlighted inside the text input box.
 
 Supported syntax tokens include:
@@ -239,7 +240,7 @@ There are two ways in which you can see whether your project is up-to-date with 
 After completing field data collection, synchronize your changes back to QFieldCloud:
 
 !!! Workflow
-    1. Open the **Side Dashboard** in QField.
+    1. Tap on **Side Dashboard** :material-menu: in QField.
     2. Tap the <span style="color:blue"> :material-cloud: </span> (a badge indicates your number of pending local changes).
         !![Cloud button](../../assets/images/getting_started_blue_button.png,400px)
     3. Tap the appropriate option for your data:
@@ -260,12 +261,12 @@ Your synchronized changes are now available to all collaborators with access to 
 :material-tablet: Fieldwork
 
 !!! Workflow
-    1. Open the **Side Dashboard** and tap the <span style="color:blue"> :material-cloud: </span> icon.
+    1. Open the **Side Dashboard** (:material-menu:) and tap the <span style="color:blue"> :material-cloud: </span> icon.
     2. Tap  on **Local changes** then tap on any **Pending changes** to view the list of queued local changes (`added`, `edited`, or `deleted`).
     3. Tap on a feature entry in the list to expand its details.
     4. To revert a specific edit, tap **Discard change** at the bottom of the expanded entry and confirm in the **Discard local change** dialog.
 
-!![Inspecting and discarding individual pending changes](../../assets/images/qfield_cloud_pending_changes.png,600px)
+    !![Inspecting and discarding individual pending changes](../../assets/images/qfield_cloud_pending_changes.png,600px)
 
 !!! Note
     - **Dependent sequential edits:** If you performed multiple sequential edits on the same feature (for example, modifying a feature's attributes and later deleting it), discarding an earlier change automatically reverts all subsequent pending changes made to that same feature to preserve data consistency.
@@ -278,8 +279,8 @@ Your synchronized changes are now available to all collaborators with access to 
 Use **Attachments history** to monitor whether photos, videos, audio recordings, and documents captured in the field have been uploaded to QFieldCloud or require troubleshooting.
 
 !!! Workflow
-    1. Open the **Side Dashboard** and tap the <span style="color:blue"> :material-cloud: </span> icon.
-    2. Tap **Attachments history** at the bottom of the cloud synchronization panel.
+    1. Open the **Side Dashboard** (:material-menu:) and tap the <span style="color:blue"> :material-cloud: </span> icon.
+    2. Tap **Attachments history** (<span style="color:lightgreen">:material-file-outline: </span>) at the bottom of the cloud synchronization panel.
     3. Review the status of each project attachment:
         - **Not uploaded yet:** The attachment belongs to local feature changes that have not been pushed yet.
         Tap **Upload local changes** or **Synchronize project** to queue the file for upload.
@@ -287,6 +288,6 @@ Use **Attachments history** to monitor whether photos, videos, audio recordings,
         - **Uploaded:** The file was successfully uploaded to QFieldCloud, along with the completion timestamp.
         - **Upload failed:** The server rejected the attachment upload. Tap the failed entry to expand its diagnostic details and HTTP error code.
 
-!![Attachments history dialog in QField](../../assets/images/qfield_cloud_attachments_history.png,400px)
+        !![Attachments history dialog in QField](../../assets/images/qfield_cloud_attachments_history.png,400px)
 
 Read more in the [Advanced QFieldCloud Setup Guide](./advanced-setup-qfc.md) and [QFieldCloud Technical Reference](../../reference/qfieldcloud/workflow.md).
