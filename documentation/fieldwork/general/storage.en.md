@@ -183,7 +183,7 @@ When browsing an active QFieldCloud project's directory in QField, colored statu
     3. Choose whether to export the **entire project** or **individual files**:
         - **Export the Entire QFieldCloud Project:** Tap the floating action button (`+`) in the bottom-right corner of the project folder view and select **Compress project and send to...** (to share a `.zip` archive of the project, offline `data.gpkg`, and media attachments) or **Upload project to WebDAV**.
 
-            !![QFieldCloud project folder floating action menu](../../assets/images/export-qfieldcloud-files-from-qfield-2-project-actions.png,350px)
+            !![QFieldCloud project folder floating action menu](../../assets/images/export-qfieldcloud-files-from-qfield-2-project-actions.png,700px)
 
         - **Export Individual Files or Folders:** Locate the target file (such as `data.gpkg` for offline layers) or media folder (such as `DCIM`), tap the **3-dotted menu (⋮)** on the right, and choose **Send to...** or **Export to folder...**.
 

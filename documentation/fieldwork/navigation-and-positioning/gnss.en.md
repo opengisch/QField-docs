@@ -88,7 +88,7 @@ Supported NMEA sentences include `GGA`, `RMC`, `GSA`, `GSV`, `GST`, `VTG`, `HDG`
 If you have selected an external receiver as the positioning device, you will find a switch `Log NMEA sentences from device to file`.
 If this is activated, all NMEA sentences coming from external positioning devices will be logged to a file.
 
-The logs will be placed in **[[App Directory](../../fieldwork/general/storage.md#5-qfield-app-directory)]/QField/logs**.
+The logs will be placed in **[[App Directory](../../fieldwork/general/storage.md#4-qfield-app-directory)]/QField/logs**.
 
 !![](../../assets/images/external_receiver_log.png,250px)
 
@@ -153,7 +153,7 @@ QField automatically subtracts this height from all GNSS altitude measurements.
 
 Correct ellipsoidal GNSS heights to orthometric heights using vertical grid shift files.
 
-Copy your **vertical grid shift files** into **[[App Directory]](../../fieldwork/general/storage.md#5-qfield-app-directory)/QField/proj**. Once placed there, the files appear in *Settings > Positioning* under the **Vertical grid shift in use** dropdown menu.
+Copy your **vertical grid shift files** into **[[App Directory]](../../fieldwork/general/storage.md#4-qfield-app-directory)/QField/proj**. Once placed there, the files appear in *Settings > Positioning* under the **Vertical grid shift in use** dropdown menu.
 
 Supported grid formats include:
 
