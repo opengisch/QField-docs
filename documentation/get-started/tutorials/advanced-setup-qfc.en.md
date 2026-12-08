@@ -63,21 +63,24 @@ GeoPackages provide a self-contained file format for centralizing field data col
 When configuring layer relations, create a dedicated UUID field and use it as the primary or foreign key.
 **Do not** use the default `fid` column for relations, as `fid` values can be reassigned during synchronization and break relational links.
 Using a [UUID](https://docs.qgis.org/latest/en/docs/user_manual/expressions/functions_list.html#id549) ensures globally unique identifiers across all offline devices. <!-- markdown-link-check-disable-line -->
+Below is a general workflow on how to the synchronization process works.
 
 !!! Workflow
+
+    :material-monitor: Desktop
 
     1. Create a new project in QGIS.
     2. Create GeoPackage layers and save them in the same folder as your QGIS project.
     3. Set the GeoPackage to **Offline editing** in the QFieldSync plugin settings by navigating to  _Project > Properties > QField_
         !![](../../assets/images/qfield-sync-qfc_config.png)
-    4. Upload the project to QFieldCloud.
+    4. Upload the project to [QFieldCloud](../tutorials/my-first-project.md#creating-qfieldcloud-project).
 
     :material-tablet: Fieldwork
 
     1. Sign in to QFieldCloud and download the project to your device.
     2. Collect and edit data, then upload your changes.
 
-    :material-monitor: Desktop preparation
+    :material-monitor: Desktop
 
     1. Download the updated files using QFieldSync (the GeoPackage file will update with the new edits).
 
@@ -86,12 +89,13 @@ Using a [UUID](https://docs.qgis.org/latest/en/docs/user_manual/expressions/func
     Every time QGIS synchronizes the project to QFieldCloud, the entire GeoPackage replaces the cloud version, whereas QField updates only the actual changes.
 
 ## PostGIS
-:material-monitor: Project Manager
 
 Using PostGIS is a good choice if your data must be visible and editable for multiple users.
 
 It requires your database to be publicly accessible, and credentials must be saved unencrypted in the QGIS project file.
 Please consider the security implications of these requirements and maintain regular backups.
+**Note:** If your PostGIS database is behind a firewall, you have to configure it accordingly to give QFieldCloud access.
+See [here](../../reference/qfieldcloud/specs.md#firewall-configuration) how this is done.
 
 Access to the database can be saved and made available for QFieldCloud in two ways:
 
@@ -99,16 +103,23 @@ Access to the database can be saved and made available for QFieldCloud in two wa
 - **Using a PG Service File:** Use a service file saved as a secret in QFieldCloud.
 We highly recommend using a PG Service file for data security.
 Read more on PG Service and secrets in the [PG Service documentation](../../how-to/project-setup/pg-service.md).
+Below is a general workflow on how to work with PostGIS databases in QField.
 
 !!! Workflow
 
-    :material-monitor: Project Manager
+    :material-monitor: Desktop
 
     1. Create a new QGIS project.
     2. Add a PostGIS layer, making sure to store credentials in the project or create a PG Service file.
     3. Ensure the PostGIS database connection is publicly accessible via a public IP or domain name (it will not work with `127.0.0.1` or `localhost`).
     4. In the QFieldSync project settings, select your preferred packaging mode.
     5. Upload the project to QFieldCloud.
+
+    :material-web: Browser
+
+    1. Sign into QFieldCloud
+    2. Direct to the project and click on **Secrets**.
+    3. Add a new secret following the steps [here](../../how-to/project-setup/pg-service.md#configuration-on-qfieldcloud)
 
     :material-tablet: Fieldwork
 
@@ -121,12 +132,10 @@ Read more on PG Service and secrets in the [PG Service documentation](../../how-
     1. View all changes directly inside the PostGIS database.
 
 !!! Note
-    When using direct database access, QField edits data directly in the PostGIS database.
+    - When using the packaging option **Direct Database Access**, QField edits data directly in the PostGIS database.
     This option requires a reliable internet connection in the field, but allows all users to view edits immediately and utilize PostGIS setup features (such as triggers and generated fields).
-
-!!! Note
     When using **Offline Editing**, QField works on a local copy of the database in a GeoPackage, which QFieldCloud syncronizes to the original database upon synchronization.
-    We recommend using offline editing to avoid data loss during connection drops.
+    - We recommend using offline editing to avoid data loss during connection drops.
     Changes become visible to other users only after synchronization occurs across devices.
     Advanced PostGIS operations (such as triggers) are unavailable on local GeoPackage copies in QField.
 
@@ -144,9 +153,7 @@ To prevent collaborators from altering project configurations, project administr
 
 Once enabled, only users with **Admin** or **Manager** roles can upload or modify restricted files, while **Editors** can continue pushing dataset changes.
 
-### Restricted Files
-
-When enabled, the following files can only be modified or uploaded by a user with an **Admin** or **Manager** role:
+The files that are markes as restricted are the following:
 
 - The primary **QGIS project file** (e.g., `my_project.qgz`)
 - The **attachments zip archive** associated with the project (e.g., `my_project_attachments.zip`)
@@ -159,7 +166,7 @@ When multiple field users synchronize edits to the same project, conflicts can o
 
 On your project's **Settings** page in QFieldCloud, you can configure two conflict-handling behaviors:
 
-- **Overwrite conflicts:** Choose whether QFieldCloud automatically resolves concurrent feature edits using the **Last Wins** policy or flags conflicts for manual review by project managers.
+- **Overwrite conflicts (default):** Choose whether QFieldCloud automatically resolves concurrent feature edits using the **Last Wins** policy or flags conflicts for manual review by project managers.
 
 !![](../../assets/images/qfc-advanced-settings-overwrite-conflicts.png)
 
@@ -176,7 +183,7 @@ Read more on conflict detection and resolution in the [Jobs Technical Documentat
 To receive notifications about activity in your teams and projects, activate the email notification option in QFieldCloud.
 
 !!! Workflow
-    1. Navigate to _Settings_ on your QFieldCloud landing page.
+    1. Navigate to **Settings** on your QFieldCloud landing page.
     2. Navigate to the **Notifications** section.
     3. Customize the notification frequency for your registered email address.
 
@@ -193,31 +200,6 @@ You can receive notifications for the following events:
 - Project membership created or deleted
 
 Notifications are only sent for actions initiated by other organization members or project collaborators.
-
-## Enhance Your Project with the "Optimized Packager"
-
-We recommend using the **Optimized Packager** over the deprecated **QGIS Core Offline Editing** packager for all projects.
-
-!!! Explanation
-    Unlike the **GIS Core Offline Editing** packager, the **Optimized Packager** consolidates filtered layers originating from the same data source into a single offline layer.
-    This preserves distinct symbologies while using less storage.
-    For example, if you set multiple filters on your project layers, older packagers downloaded the entire layer multiple times before applying filters locally.
-    With the **Optimized Packager**, filters are applied during the server packaging job, reducing download sizes.
-
-Consider this example configuration:
-
-- **Layer 1.1:** Data Source `layers.gpkg` | Table `layer1` | Filter `id % 2 = 1`
-- **Layer 1.2:** Data Source `layers.gpkg` | Table `layer1` | Filter `id % 2 = 0`
-
-**Packaging Result:**
-
-- **Optimized Packager:** Generates a single filtered layer in the offline GeoPackage combining both filter subsets (`layer1`).
-- **QGIS Core Offline Editing Packager:** Creates two separate duplicate layers in the offline GeoPackage (`Layer 1` and `Layer 2`).
-
-!![](../../assets/images/qfc_offline_packager.png,700px)
-
-!!! Note
-    Configure this setting on the **Settings** page of each project in [QFieldCloud](https://app.qfield.cloud/).
 
 ## Configuration of Attachment Folders
 
