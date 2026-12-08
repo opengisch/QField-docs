@@ -26,13 +26,16 @@ Use this field for all foreign keys and for the primary key if the layer origina
 - **For the `fid` (Feature ID):** When working with GeoPackages, reduce conflicts on the internal `fid` integer column by setting the **Default Value** to the expression `epoch(now())`.
 This generates a unique integer based on the current timestamp.
 
-!!! Tip
-    To set this up, navigate to _Layer Properties > Attributes Form_, select the `fid` field, and set **Default Value** to `epoch(now())`.
+!!! Workflow
+
+    1. Navigate to _Layer Properties > Attributes Form_
+    2. Select the `fid` field, and set the **Default Value** to `epoch(now())`.
     Ensure **Apply default value on update** is unchecked so the ID remains constant after creation.
 
 ### 3. Relative Paths
 
 Absolute paths (e.g., `C:\Users\{username}\Downloads\photo_001.jpg`) break when transferring the project to a mobile device (Android/iOS) because the file system structure differs.
+It is necessary to change this to **Relative paths**
 
 !!! Workflow
     1. Navigate to _Project > Properties... > General_.
@@ -88,7 +91,7 @@ This feature is useful when working with many photos without needing all attachm
 
 !!! Workflow
     1. Select your project on the QFieldCloud landing page.
-    2. Navigate to _Settings_.
+    2. Navigate to **Settings**.
     3. Enable the **On demand attachment files download** option.
 
 !![](../../assets/images/activating_on_demand_attachments_download.png)
@@ -104,8 +107,6 @@ When making frequent field changes with attachments, synchronize to the cloud as
 Enforce automatic pushing of pending changes from QField devices in the field and specify the automated push interval.
 Configure this remote functionality in the project settings.
 
-:material-monitor: Project Manager
-
 !!! Workflow
     1. Navigate to _Project > Properties... > QField > QFieldCloud Packaging_.
     2. Enable the **Automatically push pending changes on the following interval** option and establish your preferred interval.
@@ -115,7 +116,7 @@ Configure this remote functionality in the project settings.
 :material-tablet: Fieldwork
 
 !!! Workflow
-    1. Open the **Side Dashboard** and tap the cloud icon.
+    1. Open the **Side Dashboard (:material-menu:)** and tap the <span style="color:blue">:material-cloud:</span>.
     2. Enable the automatic push setting (defaults to 30 minutes if unconfigured in the project).
 
 !![Auto push QField](../../assets/images/auto-push-pending-changes-qfield.png,400px)
@@ -134,7 +135,6 @@ Restrict QGIS project files in field operations to prevent users with editor rig
 Project administrators can restrict access to these files in QFieldCloud.
 
 !!! Workflow
-    :material-monitor: Desktop preparation
 
     1. Navigate to _Settings_ on the QFieldCloud homepage.
     2. Enable the **Restrict project files** option.
@@ -161,9 +161,9 @@ Each file version links to the user who uploaded it.
 !!! Workflow
     1. Navigate to the **Files** section of your project.
     2. Locate the file containing versions you want to delete.
-    3. Click the three-dotted menu *(⋮)* on the right side of the file name.
+    3. Click on the :material-dots-vertical: on the right side of the file name.
     4. Review the list of versions for that file.
-    5. Click the red trash bin icon next to the version you want to delete.
+    5. Click the <span style="color:red">:material-trash-can-outline:</span> icon next to the version you want to delete.
         ![Deleting project files](../../assets/images/files_versions_for_deleting.png)
     6. Confirm the deletion when prompted.
         Optionally, enable **Also delete `n` version(s) older than the selected version** to remove all older versions.
