@@ -220,11 +220,18 @@ QField automatically maps values between fields with matching attribute names wh
 ## Geofencing
 :material-tablet: Fieldwork
 
-QField includes built-in geofencing alerts that notify you when your GPS position enters or exits designated polygon areas configured via the QFieldSync plugin in QGIS.
+QField includes built-in geofencing that monitors your live GNSS position against designated polygon boundaries (including user- or attribute-filtered zones) configured via QFieldSync in QGIS.
 
-When a geofencing alert triggers, a glowing red indicator appears in the bottom-right corner of the screen (accompanied by device vibration if supported) until you leave the restricted zone.
+Depending on how the project manager configured the project, QField provides real-time multi-sensory feedback when crossing geofenced boundaries:
+
+- **Visual Indicators and Toast Messages:** Displays an on-screen message naming the specific area entered, left, or trespassed. During an active alert (either trespassing inside a restricted area or stepping outside permitted areas), a glowing red alert indicator pulses in the bottom-right corner until your position returns to a permitted zone.
+- **Audio Feedback:** Plays either a **speech-driven voice announcement** reading the transition and area display name aloud, a **simple audio alarm** when an alert triggers, or remains silent if muted in the project settings:
+
+    <audio controls preload="none" src="/assets/audios/geofencing_alarm.wav"></audio><!-- markdown-link-check-disable-line -->
+
+- **Haptic Vibration:** Triggers a long vibration for alerts and a brief vibration for informational enter/leave transitions on supported devices (when vibration feedback is enabled in the project).
 
 ![type:video](../../assets/videos/geofencing-alert.webm)
 
-If your project is configured to prohibit digitizing inside geofenced zones, QField automatically hides the digitizing toolbar while inside the restricted area to prevent accidental data entry.
-See [here](../../how-to/navigation-and-positioning/geofencing.md) how to configure your QGIS project accordingly.
+If the project is configured with **Prevent digitizing when alerting**, QField automatically hides the digitizing toolbar while an alert is active to prevent accidental data collection in prohibited areas.
+Refer to the [Geofencing Setup Guide](../../how-to/navigation-and-positioning/geofencing.md) to configure geofencing rules in QGIS.
