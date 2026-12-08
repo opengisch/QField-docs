@@ -126,12 +126,14 @@ You can set custom **Project Colors** in QGIS project also.
 
     !![](../../assets/images/how_to_project_colors.png)
 
+    !![](../../assets/images/attribute-form-colors.png)
+
 ## Unique Values Widget
 
 Presents a dropdown list of every distinct non-null value already recorded in that attribute field across the layer, or lets you tap the search icon to filter values in a searchable popup.
 When the widget is configured as **Editable** in QGIS, the user can also type a new custom value directly into the field with inline auto-completion.
 
-<!-- !![Unique Values widget in QField](../../assets/images/attribute-form-unique-values.png,300px) -->
+!![Unique Values widget in QField](../../assets/images/attribute-form-unique-values.png,700px)
 
 ## Working with Relations
 For detailed information on setting up layer relations in QGIS, refer to the [QGIS Relations Documentation](https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/joins_relations.html#setting-relations-between-multiple-layers). <!-- markdown-link-check-disable-line -->
@@ -141,7 +143,7 @@ For detailed information on setting up layer relations in QGIS, refer to the [QG
 When using value maps as a widget type you can decide whether you want the value options as a list or buttons.
 You select the maximum number of values with which the threshold between list and buttons will be set.
 
-!![QField Value Map Editor as Buttons](../../assets/images/qfield-value-map-options.png,300px)
+!![QField Value Map Editor as Buttons](../../assets/images/qfield-value-map-options.png,700px)
 
 !!! Workflow
 
