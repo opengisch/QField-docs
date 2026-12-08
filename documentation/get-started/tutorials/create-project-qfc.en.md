@@ -76,7 +76,7 @@ Cloning creates an isolated, completely independent project space, cleanly repli
 
 !!! Workflow
 
-    1. On the QFieldCloud landing page, click on the :material-dots-vertical: next to the project profile you want to duplicate.
+    1. On the QFieldCloud landing page, click on :material-dots-vertical: next to the project profile you want to duplicate.
     2. Select the **Clone Project** option.
     3. Choose a unique name and pick the target owner profile space (User or Organization).
     4. Define a custom bounding box coordinate set inside the **Project extent** setting parameters to update the map's initial zoom area focus.
