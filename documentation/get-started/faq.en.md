@@ -54,13 +54,20 @@ tx_slug: documentation_get-started_faq
 ??? help "I have a question about QField or QFieldCloud. Who can I ask?"
 
     I have a question about QField or QFieldCloud. Who can I ask?
-    We have a [discussion platform](https://github.com/opengisch/QField/discussions) to connect with other members of our community. If you need professional support please [contact us](mailto:info@opengis.ch).
+    We have a [discussion platform](https://community.qfield.org/) to connect with other members of our community. If you need professional support please [contact us](mailto:sales@qfield.cloud).
 
 ## Billing
 
+??? help "What is the difference between the **"Flex-"** and the **"Flat"** plan?"
+
+    - The **Flat plan** lets you choose a specific number of members that can be part of your organization at once.
+    Each member will be charged on a monthly basis, despite being active or inactive.
+    Additionally, you will receive 1 GB of storage per added member.
+    - The **Flex Plan** lets add as many members to your organization as you want, but you only pay for those who are active during a monthly period.
+    Unlike the **Flat plan** you get 1 GB of storage only.
+
 ??? help "What is the difference between "metered" and "licensed" users on my invoice?"
 
-    ## What is the difference between the metered and licensed users on my invoice?
     A **metered user** is billed upon activity.
     When subscribing to a flex plan, the monthly invoice will depend on the number of metered users.
     By default one user will be charged, despite of activity or not.
@@ -69,7 +76,6 @@ tx_slug: documentation_get-started_faq
 
 ??? help "Why am I still being invoiced? I cancelled my subscription already."
 
-    ## Why am I still being invoiced? I cancelled my subscription already.
     In QFieldCloud there are two billing pages.
     One for your personal account and one for your organization(s).
     Make sure that you cancel all subscriptions, if you do not wish to use them anymore.
@@ -89,5 +95,15 @@ tx_slug: documentation_get-started_faq
     If you need multiple people working concurrently on a single project (e.g., `survey_001`), you must subscribe to an **Organization Plan**.
     This allows you to have distinct accounts for each team member (e.g., `ninja_001`, `ninja_002`, `ninja_00n`).
     A user with administrative rights can add, remove, or change the permissions of these users within the Organization and its projects.
+
+??? help "Can the invoices be sent to an alternative mail?"
+
+    No, the invoices will appear in the billing section of your QFieldCloud account.
+    If your financial staff requires a copy of the invoice, please send them a PDF of the invoice provided to you.
+
+??? help "Please change my billing details to the new address"
+
+    You can easily update your billing details under your personal **Settings** page in QFieldCloud.
+    We cannot update your billing details.
 
 You can find more plans and service related questions in the [QFieldCloud FAQ](https://qfield.cloud/faq) page.
