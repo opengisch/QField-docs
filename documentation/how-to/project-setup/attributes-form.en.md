@@ -110,7 +110,7 @@ The **Range Widget (Spinbox, Slider, and Dial)** displays as a
 - or a circular **Dial**.
 This mode is ideal for bearings, azimuths such as `0°`–`359°`, or bounded measurements.
 
-    !![Range widget in Dial mode](../../assets/images/attribute-form-range-dial.png,800px)
+    !![Range widget in Dial mode](../../assets/images/attribute-form-range-dial.png,400px)
 
 ## Color Widget and Project Colors
 
