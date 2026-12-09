@@ -222,7 +222,7 @@ QField automatically maps values between fields with matching attribute names wh
 
 QField includes built-in geofencing that monitors your live GNSS position against designated polygon boundaries (including user- or attribute-filtered zones) configured via QFieldSync in QGIS.
 
-Depending on how the project manager configured the project, QField provides real-time multi-sensory feedback when crossing geofenced boundaries:
+Depending on how you configured the project, QField provides real-time multi-sensory feedback when crossing geofenced boundaries:
 
 - **Visual Indicators and Toast Messages:** Displays an on-screen message naming the specific area entered, left, or trespassed. During an active alert (either trespassing inside a restricted area or stepping outside permitted areas), a glowing red alert indicator pulses in the bottom-right corner until your position returns to a permitted zone.
 - **Audio Feedback:** Plays either a **speech-driven voice announcement** reading the transition and area display name aloud, a **simple audio alarm** when an alert triggers, or remains silent if muted in the project settings:
