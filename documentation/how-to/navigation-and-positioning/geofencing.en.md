@@ -11,9 +11,8 @@ You can customize visual, audio, and vibration feedback, filter active zones dyn
 Configure geofenced boundaries and alert rules in QGIS using the **QFieldSync** plugin.
 
 ## Geofencing Settings
-:material-monitor: Project Manager
 
-Open _Project > Properties... > QField_ and scroll to the **Geofencing** group box to configure the following parameters:
+Open _Project > Properties... > QField_ and scroll to  **Geofencing** to configure the following parameters:
 
 !![Geofencing settings in QFieldSync](../../assets/images/geofencing-settings.png)
 
@@ -29,7 +28,7 @@ Open _Project > Properties... > QField_ and scroll to the **Geofencing** group b
 
      <audio controls preload="none" src="/assets/audios/geofencing_alarm.wav"></audio><!-- markdown-link-check-disable-line -->
 
-    - **Speech-driven area display name feedback *(Default)*:** Uses device text-to-speech to read aloud the transition message and the specific area's display name for both alerts and informational transitions.
+    - **Speech-driven area display name feedback *(Default)*:** Enabling this option will result in the configured **Display Name** being read out loud.
 
     !![Geofencing audio feedback options](../../assets/images/geofencing-settings-audiofeedback.png)
 
@@ -39,7 +38,8 @@ Open _Project > Properties... > QField_ and scroll to the **Geofencing** group b
 !!! Tip
     **Set a Descriptive Layer Display Name**
 
-    Both the on-screen toast notifications and **Speech-driven area display name feedback** use the geofencing polygon layer's **Display Name** to identify each zone. In QGIS, open _Vector Layer Properties... > Display_ on your geofencing layer and select a meaningful name field or expression (such as `"zone_name"`) so field users hear and see clear area names instead of numeric IDs.
+    Both the on-screen toast notifications and **Speech-driven area display name feedback** use the geofencing polygon layer's **Display Name** to identify each zone.
+    See [here](../qfield-interface/map-interaction.md#display-expression) how this is done.
 
 ## Defining Geofenced Areas
 
@@ -54,7 +54,7 @@ Open _Project > Properties... > QField_ and scroll to the **Geofencing** group b
 
     !![](../../assets/images/geofencing-setting-areas-layer.png)
 
-See the [Fieldwork Geofencing section](../../fieldwork/data-collection/digitize.md#geofencing) for how alerts behave on the mobile device in QField.
+See [Geofencing](../../fieldwork/data-collection/digitize.md#geofencing) to see how alerts behave in QField.
 
 ## Filtering Geofenced Areas by Expression
 
@@ -63,7 +63,7 @@ Use **Geofencing areas filter** to restrict which polygons act as active geofenc
 !!! Workflow
     1. In QGIS, navigate to _Project > Properties... > QField_ and enable **Geofencing**.
     2. Select your polygon layer under **Geofencing areas layer** to enable the filter input.
-    3. In **Geofencing areas filter**, type a filter expression or click the **Expression Dialog** button ($\varepsilon$) to build one:
+    3. In **Geofencing areas filter**, type a filter expression or click on (:material-epsilon:) to build one:
         - **Example 1 (Exempting authorized QFieldCloud users from restricted zones):**
           ```sql
           NOT array_contains(string_to_array("allowed_users"), @cloud_username)
