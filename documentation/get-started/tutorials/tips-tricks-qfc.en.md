@@ -30,7 +30,7 @@ This generates a unique integer based on the current timestamp.
 
     1. Navigate to _Layer Properties > Attributes Form_
     2. Select the `fid` field, and set the **Default Value** to `epoch(now())`.
-    Ensure **Apply default value on update** is unchecked so the ID remains constant after creation.
+    Ensure **Apply default value on update** is unchecked so the ID remains constant after first creation.
 
 ### 3. Relative Paths
 

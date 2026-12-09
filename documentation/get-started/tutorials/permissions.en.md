@@ -139,7 +139,7 @@ Read [here](#project-capabilities) about which role is appropriate for your need
 When switching a **Public** project to **Private**, QFieldCloud enforces validation checks before saving the change:
 
 1. **Check for Non-Organization Members:** If collaborators on an organization project are not members of the organization, you must remove them or add them as organization members before making the project private.
-2. **Check for Subscription Plan Limits:**: The total collaborators must not exceed the collaborator limit on the project owner's subscription.
+2. **Check for Subscription Plan Limits:** The total collaborators must not exceed the collaborator limit on the project owner's subscription.
    Remove additional collaborators before setting visibility to private.
 
 !!! Note

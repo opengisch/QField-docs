@@ -30,7 +30,7 @@ A team consists of one or more organization members within the organization.
 If you have multiple members that always work together, you can add them to one team.
 Following, you can add the team as a collaborator to the project, rather than each member, one by one.
 
-- Members with an **owner** or **admin** role can create teans and add them to projects to allow specific permissions to several users at once.
+- Members with an **owner** or **admin** role can create teams and add them to projects to allow specific permissions to several users at once.
 - Teams can be added as collaborators only to projects owned by the same organization.
 - Organization members can be part of multiple teams.
 - If an organization member is a project collaborator directly or through multiple teams, that organization member has the highest possible role.
@@ -76,11 +76,11 @@ Projects of type **template** act as read-only projects for field workers while 
 
     1. When creating a project in **QFieldSync**, change the project type to **Template** if you want it to be used as a template.
 
-     !![](../../assets/images/qfs_project_type_selection.png)
+    !![](../../assets/images/qfs_project_type_selection.png)
 
-     To designate a project as a template (when already exist in QFieldCloud), navigate to the project's **Settings** section and change the **Project Type** dropdown to **Template**.
+    To designate a project as a template (when already exist in QFieldCloud), navigate to the project's **Settings** section and change the **Project Type** dropdown to **Template**.
 
-     !![](../../assets/images/qfc_project_type_selection.png, 800px)
+    !![](../../assets/images/qfc_project_type_selection.png, 800px)
 
 #### Shared Datasets Project
 
@@ -109,7 +109,7 @@ You can add collaborators to your projects under app.qfield.cloud in the corresp
     1. Direct to the *project overview page* > *collaborator*
     2. Add the desired user or teams.
 
-    ![type:video](../../assets/videos/multi_select.webm)
+    !![](../../assets/images/qfc_batch_add_collaborators.png)
 
     **Note:**
     You can add up to 20 users/teams at once.

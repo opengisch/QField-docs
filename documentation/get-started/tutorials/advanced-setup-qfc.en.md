@@ -94,8 +94,7 @@ Using PostGIS is a good choice if your data must be visible and editable for mul
 
 It requires your database to be publicly accessible, and credentials must be saved unencrypted in the QGIS project file.
 Please consider the security implications of these requirements and maintain regular backups.
-**Note:** If your PostGIS database is behind a firewall, you have to configure it accordingly to give QFieldCloud access.
-See [here](../../reference/qfieldcloud/specs.md#firewall-configuration) how this is done.
+**Note:** If your PostGIS database is behind a firewall, you have to configure it accordingly to give QFieldCloud access [secret](../../reference/qfieldcloud/specs.md#firewall-configuration) how this is done.
 
 Access to the database can be saved and made available for QFieldCloud in two ways:
 
@@ -153,7 +152,7 @@ To prevent collaborators from altering project configurations, project administr
 
 Once enabled, only users with **Admin** or **Manager** roles can upload or modify restricted files, while **Editors** can continue pushing dataset changes.
 
-The files that are markes as restricted are the following:
+Files that are marked as restricted are the following:
 
 - The primary **QGIS project file** (e.g., `my_project.qgz`)
 - The **attachments zip archive** associated with the project (e.g., `my_project_attachments.zip`)
