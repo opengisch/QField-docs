@@ -10,10 +10,14 @@ tx_slug: documentation_reference_qfieldcloud_concepts
 To interact with QFieldCloud you need to be a registered user. Each user can create, modify and delete **projects** and **organizations**.
 ## Organizations
 
-Organizations are shared accounts where multiple QFieldCloud users can collaborate across many projects at once.
-Owners and administrators can manage member access to the organization's projects and projects with sophisticated security and administrative features.
-Any QFieldCloud user can own or participate in one or more organizations.
-Each organization owns one or more projects.
+Organizations are additional accounts that are owned by one personal user.
+In an organization, multiple QFieldCloud users can collaborate across projects at once.
+
+- The owner of the organization automatically has administrator rights and manages the billing of the organization (if applicable)
+- An organization can have more than one member
+- Owners and other administrators can manage member access to the organization's projects and administer the different project settings.
+- Any QFieldCloud user can own or participate in one or more organizations.
+- Each organization can own one or more projects.
 
 ### Organization members
 
@@ -22,19 +26,22 @@ Members with **owner** or **admin** role can add other members.
 
 ### Organization teams
 
-Teams allow organization members with an **owner** or **admin** role to easily assign permissions to multiple users at once.
 A team consists of one or more organization members within the organization.
-When a team is assigned a role in a project, all the team members automatically have that role too.
-Teams can be added as collaborators only to projects owned by the same organization.
-One organization member can be part of multiple teams.
-If an organization member is a project collaborator directly or through multiple teams, that organization member has the highest possible role.
+If you have multiple members that always work together, you can add them to one team.
+Following, you can add the team as a collaborator to the project, rather than each member, one by one.
+
+- Members with an **owner** or **admin** role can create teams and add them to projects to allow specific permissions to several users at once.
+- Teams can be added as collaborators only to projects owned by the same organization.
+- Organization members can be part of multiple teams.
+- If an organization member is a project collaborator directly or through multiple teams, that organization member has the highest possible role.
 
 ## Projects
 
 Projects are the main data container within QFieldCloud.
-Each user can create one or more QFieldCloud projects.
-Each project contains a single `.qgs`/`.qgz` QGIS project file, the geospatial files - GeoPackages, Tiffs, and additional data such as photos, PDFs etc.
-All project data files must be within a single QFieldCloud project.
+
+- Each user can create one or more QFieldCloud projects.
+- Each project contains a single `.qgs`/`.qgz` QGIS project file, the geospatial files - GeoPackages, Tiffs, and additional data such as photos, PDFs etc.
+- All project data files must be within a single QFieldCloud project.
 
 Read more about [QFieldCloud Projects](../../reference/qfieldcloud/projects.md).
 
@@ -67,13 +74,13 @@ Projects of type **template** act as read-only projects for field workers while 
 
 !!! Workflow
 
-    When creating a project in **QFieldSync**, change the project type to **Template** if you want it to be used as a template.
+    1. When creating a project in **QFieldSync**, change the project type to **Template** if you want it to be used as a template.
 
-     !![](../../assets/images/qfs_project_type_selection.png)
+    !![](../../assets/images/qfs_project_type_selection.png)
 
-     To designate a project as a template (when already exist in QFieldCloud), navigate to the project's **Settings** section and change the **Project Type** dropdown to **Template**.
+    To designate a project as a template (when already exist in QFieldCloud), navigate to the project's **Settings** section and change the **Project Type** dropdown to **Template**.
 
-     !![](../../assets/images/qfc_project_type_selection.png, 800px)
+    !![](../../assets/images/qfc_project_type_selection.png, 800px)
 
 #### Shared Datasets Project
 
@@ -83,16 +90,16 @@ Despite being visible in your QGIS project, they are not part of the synchroniza
 
 ### Project collaborators
 
-A project collaborator is another QFieldCloud user invited to contribute to a project.
-One project may have multiple collaborators.
-Collaborators can have the roles **Admin**, **Manager**, **Editor**, **Reporter**, and **Reader**.
-Only users with the roles of **Admin** and **Manager** can add more users as collaborators to the project.
-If the project is owned by an organization, whole **teams** (e.g. `@organization/team`) can also be added as collaborators.
-Read more about [collaborator roles](../../get-started/tutorials/permissions.md).
+Project collaborators correspond to the users that have access to QField projects.
+
+- One project may have multiple collaborators.
+- Collaborators can have the roles **Admin**, **Manager**, **Editor**, **Reporter**, and **Reader**.
+- Only users with the roles of **Admin** and **Manager** can add more users as collaborators to the project.
+- If the project is owned by an organization, whole **teams** (e.g. `@organization/team`) can also be added as collaborators.
+
+Read more about [collaborator roles](../../get-started/tutorials/permissions.md) and their specific permissions.
 
 ### Adding collaborators to a project
-
-:material-monitor: Desktop preparation
 
 In order to add users to your projects, they need to be part of your organization.
 You can add collaborators to your projects under app.qfield.cloud in the corresponding project page.
@@ -102,7 +109,7 @@ You can add collaborators to your projects under app.qfield.cloud in the corresp
     1. Direct to the *project overview page* > *collaborator*
     2. Add the desired user or teams.
 
-    ![type:video](../../assets/videos/multi_select.webm)
+    !![](../../assets/images/qfc_batch_add_collaborators.png)
 
     **Note:**
     You can add up to 20 users/teams at once.

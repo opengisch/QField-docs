@@ -102,9 +102,7 @@ Each project can be configured as **Private** or **Public** when creating a proj
 
 !!! Workflow
 
-    :material-monitor: Project Manager
-
-    1. Log into QFieldCloud and select your project.
+    1. Log into QFieldCloud in your browser and select your project.
     2. Navigate to **Settings** in the project menu.
     3. Check or uncheck **Is public**.
 
@@ -112,7 +110,7 @@ Each project can be configured as **Private** or **Public** when creating a proj
 
 In QFieldCloud, the status icon next to the project name indicates project visibility: a lock icon (🔒) represents a Private project, while an unadorned project title represents a Public project.
 
-- **Private Projects:** The project owner, organization owner, and organization admins are automatically assigned the **Admin** project role.
+- **Private Projects:** The project owner, organization owner, and organization admins are automatically assigned with the **Admin** project role.
   Anyone else trying to access the project will be denied unless they are explicitly added as project collaborators.
 
 !!! Note
@@ -141,7 +139,7 @@ Read [here](#project-capabilities) about which role is appropriate for your need
 When switching a **Public** project to **Private**, QFieldCloud enforces validation checks before saving the change:
 
 1. **Check for Non-Organization Members:** If collaborators on an organization project are not members of the organization, you must remove them or add them as organization members before making the project private.
-2. **Check for Subscription Plan Limits:**: The total collaborators must not exceed the collaborator limit on the project owner's subscription.
+2. **Check for Subscription Plan Limits:** The total collaborators must not exceed the collaborator limit on the project owner's subscription.
    Remove additional collaborators before setting visibility to private.
 
 !!! Note
