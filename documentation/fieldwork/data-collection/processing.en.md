@@ -12,8 +12,8 @@ In QField you can not only move or duplicate your features, you can also change,
 !!! Workflow
 
     1. Tap on the map canvas to select the feature(s), you wish to modify.
-    2. Once selected, open the **3-dotted menu (⋮)**
-    3. Open the **processing** option and tap on  **Process Selected Feature(s)**.
+    2. Once selected, tap on :material-dots-vertical:
+    3. Open the **Processing** option and tap on  **Process Selected Feature(s)**.
     !![process selected features](../../assets/images/process_selected_features.png)
     4. You can select among **All Algorithms** and add them as **Favorites** if you like
     !![processing algorithms](../../assets/images/processing_algorithms.png "")
