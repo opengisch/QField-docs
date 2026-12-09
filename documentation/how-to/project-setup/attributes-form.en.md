@@ -24,12 +24,13 @@ Below is an overview what  **widget types** are available and supported in QFiel
 | Date / Time        | :material-check: |                                                                                                                          |
 | Checkbox           | :material-check: |                                                                                                                          |
 | Hidden             | :material-check: |                                                                                                                          |
-| Range              | :material-check: | Editable spinbox and slider                                                                                              |
+| Range              | :material-check: | Editable spinbox, slider and dial                                                                                             |
 | Relation Editor    | :material-check: |                                                                                                                          |
 | Relation Reference | :material-check: |                                                                                                                          |
 | Text Edit          | :material-check: |                                                                                                                          |
 | Value Map          | :material-check: | Combobox or radio button (the latter unique to QField)                                                                   |
 | Value Relation     | :material-check: | Combobox or radio button (the latter unique to QField)                                                                   |
+| Unique Values      | :material-check: |
 | UUID Generator     | :material-check: |                                                                                                                          |
 
 QField also supports container widgets:
@@ -100,6 +101,40 @@ To use Wizard Mode, your feature form must first be set up into tabs.
     This is how it will look in QField:
     ![type:video](../../assets/videos/qfield_form_wizard.mp4)
 
+## Range Widget
+
+The **Range Widget (Spinbox, Slider, and Dial)** displays as a
+
+- Text spinbox
+- A horizontal slider,
+- or a circular **Dial**.
+This mode is ideal for bearings, azimuths such as `0°`–`359°`, or bounded measurements.
+
+    !![Range widget in Dial mode](../../assets/images/attribute-form-range-dial.png,400px)
+
+## Color Widget and Project Colors
+
+This widget allows the user to open QField's color picker, where the user can choose from specific colors.
+You can set custom **Project Colors** in QGIS project also.
+
+!!! Workflow
+
+    1. Direct to _Project > Properties_
+    2. Switch to the **Colors** Tab
+    3. Click on the <span style="color:green">:material-plus-outline:</span>
+    4. Decide on your project color and click **OK** and apply the changes
+
+    !![](../../assets/images/how_to_project_colors.png)
+
+    !![](../../assets/images/attribute-form-colors.png)
+
+## Unique Values Widget
+
+Presents a dropdown list of every distinct non-null value already recorded in that attribute field across the layer, or lets you tap the search icon to filter values in a searchable popup.
+When the widget is configured as **Editable** in QGIS, the user can also type a new custom value directly into the field with inline auto-completion.
+
+!![Unique Values widget in QField](../../assets/images/attribute-form-unique-values.png,700px)
+
 ## Working with Relations
 For detailed information on setting up layer relations in QGIS, refer to the [QGIS Relations Documentation](https://docs.qgis.org/latest/en/docs/user_manual/working_with_vector/joins_relations.html#setting-relations-between-multiple-layers). <!-- markdown-link-check-disable-line -->
 
@@ -108,7 +143,7 @@ For detailed information on setting up layer relations in QGIS, refer to the [QG
 When using value maps as a widget type you can decide whether you want the value options as a list or buttons.
 You select the maximum number of values with which the threshold between list and buttons will be set.
 
-!![QField Value Map Editor as Buttons](../../assets/images/qfield-value-map-options.png,300px)
+!![QField Value Map Editor as Buttons](../../assets/images/qfield-value-map-options.png,700px)
 
 !!! Workflow
 
