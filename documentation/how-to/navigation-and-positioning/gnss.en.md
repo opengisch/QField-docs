@@ -48,7 +48,7 @@ Any measured altitude will be corrected by this value.
 
 Altitude values can be corrected with vertical grid shift files to calculate orthometric height.
 
-Vertical grid shift files have to be made available to QField by putting them into the QField app folder **[[App Directory]](../../fieldwork/general/storage.md#5-qfield-app-directory)/QField/proj**.
+Vertical grid shift files have to be made available to QField by putting them into the QField app folder **[[App Directory]](../../fieldwork/general/storage.md#4-qfield-app-directory)/QField/proj**.
 Once the grid shift file is placed there, it is available in QField in the *Positioning settings* under *Vertical grid shift in use*.
 
 

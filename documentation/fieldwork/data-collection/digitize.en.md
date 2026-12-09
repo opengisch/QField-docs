@@ -220,12 +220,9 @@ QField automatically maps values between fields with matching attribute names wh
     !![](../../assets/images/delete-multiple-features.png)
 
 ## Geofencing
-:material-tablet: Fieldwork
 
-QField includes built-in geofencing alerts that notify you when your GNSS position enters or exits designated polygon areas configured via the QFieldSync plugin in QGIS.
-
-When a geofencing alert triggers, a glowing red indicator appears in the bottom-right corner of the screen (accompanied by device vibration if supported) until you leave the restricted zone.
-
+QField includes a built-in geofencing that monitors your live GNSS position against selected polygon boundaries (including user- or attribute-filtered zones) configured via QFieldSync in QGIS.
 ![type:video](../../assets/videos/geofencing-alert.webm)
 
-If your project is configured to prohibit digitizing inside geofenced zones, QField automatically hides the digitizing toolbar while inside the restricted area to prevent accidental data entry.
+If the project is configured with **Prevent digitizing when alerting**, QField automatically hides the digitizing toolbar while an alert is active to prevent accidental data collection in prohibited areas.
+Refer to the [Geofencing Setup Guide](../../how-to/navigation-and-positioning/geofencing.md) to configure geofencing rules in QGIS.
