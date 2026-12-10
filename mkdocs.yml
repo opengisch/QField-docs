@@ -72,6 +72,7 @@ nav:
   - In the field:
       - fieldwork/index.md
       - General:
+          - fieldwork/general/ui-overview.md
           - fieldwork/general/projects.md
           - fieldwork/create-project.md
           - fieldwork/general/plugins.md
