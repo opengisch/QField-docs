@@ -115,15 +115,9 @@ Set the widget type to **Attachment** in the `apiary_picture` child layer.
     4. Click **Apply**
     !![widgets](../../assets/images/add-1-n-pictures-widgets_picture.png)
 
-## Drawing Templates
+## Templates
 
-QField includes built-in drawing and sketching tools to annotate captured images, draw on blank canvases, or sketch over templates.
-
-![type:video](../../assets/videos/drawing-sketch-feature2.mp4)
-
-### Drawing templates
-
-On top of annotating captured images, QField supports drawing from image templates.
+It is possible to include project or organization wide drawing templates in QField.
 The following two methods are available to add templates:
 
 - **Drawing Templates Folder on Desktop**: You can create a folder (`drawing_templates`) within your project folder and populate it with images.
@@ -133,13 +127,13 @@ You can copy images directly into this folder and they will act as templates in 
 
 ## Image Stamping
 
-You can add image stamps to your pictures.
+You can also add image stamps to your pictures.
 This includes, for instance, the date, the location, the title or other desired information.
 
 !!! Workflow
 
-    1. Navigate to the *Project* > *Properties* > *QField*
-    2 Switch to the third tab at the top of the window **Attachments and Directories**
+    1. Navigate to  *Project* > *Properties* > *QField*
+    2. Switch to **Attachments and Directories**
     2. Click on **Settings** next to **Customize image stamping details**.
 
 !![](../../assets/images/accessing_image_stamping_setting.png,600px)
@@ -184,7 +178,6 @@ Store EXIF geotag parameters (such as latitude, longitude, and camera orientatio
     Be sure to reflect this in the QGIS expression.
     For example, the expression `exif(@project_folder + '/' + "path", 'Exif.Image.Orientation')` retrieves the orientation of the picture stored in *path*.
     For more tags visit the [QField EXIF reference documentation](../../reference/exif.md) and the [exiv library documentation](https://exiv2.org/tags.html).
-    5. Completed! QField now captures and stores the EXIF tags in the pictures table while taking pictures.
 
 ## Maximum picture size
 
@@ -192,8 +185,8 @@ You can set the maximum picture size to save space.
 
 !!! Workflow
 
-    1. *Project* > *Properties* > *QField*
-    2. Change to the third tab at the top of the window **Attachments and Directories**
+    1. Navigate to *Project* > *Properties* > *QField*
+    2. Change to **Attachments and Directories**
     3. Set the maximum size
     !![](../../assets/images/maximum_picture_size_attachments.png, 800px)
 
@@ -204,7 +197,7 @@ All paths are relative to the project directory.
 
 !!! Workflow
 
-    1. *Project* > *Properties* > *QField*
-    2. Change to the third tab at the top of the window **Attachments and Directories**
-    3. Choose between **Attachments** or **Data**
+    1. Navigate to *Project* > *Properties* > *QField*.
+    2. Change to the third tab at the top of the window **Attachments and Directories**.
+    3. Choose between **Attachments** or **Data**.
     !![Attachments directories](../../assets/images/attachments_directories.png,1000px)

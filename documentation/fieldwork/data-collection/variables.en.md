@@ -15,13 +15,13 @@ If your project contains project-specific variables, they will be editable under
 
 !!! Workflow
 
-    1. Open the **Side Dashboard**
-    2. Tap on the **3-dotted-menu** and tap **Settings**
+    1. Open the **Side Dashboard** (:material-menu:)
+    2. Tap on :material-dots-vertical: and tap **Settings**
     3. Switch to the **Variables** Tab.
     Here you will see a list of all variables currently applicable to your project.
     4. Click on **Add a new variable** at the bottom of the variable list.
-    **4a.** If you want to modify a project specific variable (it will appear above the "general" variables).
-    5. Enter the name and value for your new variable and save.
+    **4a.** If you want to modify a project specific variable (it will appear above the **General** variables).
+    5. Enter the name and value for your new variable.
 
     !![Configuration of editable variables in addition to the pre-defined system variables.](../../assets/images/configure_global_variables.png,400px)
 
