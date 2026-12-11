@@ -38,15 +38,14 @@ To see all your saved bookmarks at once you can access the Bookmark List.
 
 !!! Workflow
 
-    1. Open the **Side Dashboard**.
-    2. Tap the **3-dotted menu** and select **Bookmarks** in the menu.
+    1. Open the **Side Dashboard** (:material-menu:).
+    2. Tap the :material-dots-vetical: and select **Bookmarks** :material-bookmark: in the menu.
     3. The Bookmark List will open, categorized into color groups (<span style="color:green">**Green**</span>, <span style="color:orange">**Orange**</span>, <span style="color:red">**Red**</span>, <span style="color:blue">**Blue**</span>).
     If there are project bookmarks, which were created in QGIS before, they will be shown in this list
     4. Tap any bookmark in the list to instantly jump to its location on the map.
     !![](../../assets/images/list_panel_bookmarks.png)
 
 ## Adding a new bookmark
-:material-tablet: Fieldwork
 
 Bookmark locations capture both the target point coordinates and the active map scale to preserve your preferred zoom level.
 
@@ -65,7 +64,7 @@ Bookmark locations capture both the target point coordinates and the active map 
     Option 2: Location Pie Menu
 
     1. Tap on your current location marker on the map canvas.
-    2. Tap the **Bookmark** symbol in the bottom-right of the pie menu.
+    2. Tap the :material-bookmark-plus: in the bottom-right of the pie menu.
     3. Define the name and select a color.
     !![](../../assets/images/pie-menu-bookmark.png, 300px)
 
@@ -76,22 +75,24 @@ You can also export them as standalone vector datasets, such as GeoPackages.
 
 ### Individual bookmark actions
 
-Under the Bookmark List Panel, tap the **3-dotted menu (⋮)** next to the user bookmark in the Bookmark List panel to access quick actions:
+!!! Workflow
 
-- **Edit Bookmark:** Modify the name or change the color group.
-- **Copy Bookmark Details:** Copies the bookmark name and its geographic coordinates (formatted in map CRS) directly to your clipboard.
-- **Navigate to bookmark:** Sets the location as your active navigation destination.
-- **Delete Bookmark:** Permanently removes the bookmark.
-!![](../../assets/images/bookmarks_individual_actions.png, 300px)
+    Under the Bookmark List Panel, tap the :material-dots-vertical: next to the user bookmark in the Bookmark List panel to access quick actions:
+
+    - **Edit Bookmark: (:material-pencil:)** Modify the name or change the color group.
+    - **Navigate to bookmark (:material-flag-outline:):** Sets the location as your active navigation destination.
+    - **Copy Bookmark Details (:material-content-copy:):** Copies the bookmark name and its geographic coordinates (formatted in map CRS) directly to your clipboard.
+    - **Delete Bookmark (:material-trash-can:):** Permanently removes the bookmark.
+    !![](../../assets/images/bookmarks_individual_actions.png, 300px)
 
 ### Multi-selection and deletion
 
 !!! Workflow
 
     1. Open the **Bookmarks List**.
-    2. Long-press on any user bookmark, or tap the top **3-dotted menu (⋮)** and select **Toggle Bookmark Selection**.
+    2. Long-press on any user bookmark, or tap the top :material-dots-vertical: and select **Toggle Bookmark Selection**.
     3. Check the boxes next to the bookmarks you wish to select.
-    4. Tap the **3-dotted menu (⋮)** and select **Delete Selected Bookmark(s)**.
+    4. Tap the :material-dots-vertical: and select **Delete Selected Bookmark(s)** (:material-trash-can:).
     !![](../../assets/images/delte_multiple_bookmarks.png, 300px)
 
 ### Exporting bookmarks
@@ -104,13 +105,13 @@ You can export your user bookmarks into a standalone GeoPackage (`.gpkg`) to sha
 
     **Option 1: Export all Bookmarks**
 
-    2. Tap **the 3-dotted menu (⋮)**
+    2. Tap :material-dots-vertical:
     3. Select **Export All User Bookmarks**.
 
     **Option 2: To export selected bookmarks**
 
     2. Long-press on the bookmark(s) you wish to export
-    3. Open the **3-dotted menu (⋮)**
+    3. Tap on the :material-dots-vertical:
     4. Select **Export Selected Bookmark(s)**.
 
     In both cases QField will compile the point geometries, names, and color into a `.gpkg` file and prompt you with the **Send to...** dialog to transfer the file via email, cloud drive, or messaging apps.
@@ -124,15 +125,15 @@ You can set any bookmark directly as an active navigation destination.
 
     **Option 1: Via the Bookmark List**
 
-    1. Open the **Side Dashboard**
-    2. Tap the **3-dotted menu (⋮)** and select **Bookmarks**.
-    2. Tap the **3-dotted menu (⋮)** next to the bookmark name.
+    1. Open the **Side Dashboard** (:material-menu:)
+    2. Tap the :material-dots-vertical: and select **Bookmarks (:material-bookmarks:)**.
+    2. Tap the :material-dots-vertical: next to the bookmark name.
     3. Select **Navigate to bookmark** (purple navigation flag icon).
     !![](../../assets/images/navigate_to_bookmark.png, 300px)
 
     **Option 2: Via Search (Locator)**
 
-    1. Tap the **Search Bar** on the map canvas.
+    1. Tap the **Search Bar** (:material-magnify:) on the map canvas.
     2. Type the bookmark name (or type `b ` to filter explicitly for bookmarks).
     3. In the search results list, tap the <span style="color:purple">:material-flag:</span> next to the bookmark name to immediately start navigating, or tap the text to center the map canvas.
     !![](../../assets/images/bookmarks-search.png, 300px)

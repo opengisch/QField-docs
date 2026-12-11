@@ -6,19 +6,18 @@ tx_slug: documentation_fieldwork_digitize
 # Digitize and Edit
 
 QField allows you to digitize, edit, and delete point, line, and polygon features along with their attributes in the field.
-To modify only existing attribute values, stay in **Browse Mode**.
-To add new features or modify existing geometries, switch to **Digitize Mode**.
+To modify only existing attribute values, stay in **Browse Mode** :material-map:.
+To add new features or modify existing geometries, switch to **Digitize Mode** :material-pencil:.
 
-## Digitizing Mode and Active Layer Bar
+When switching to :material-pencil:, a **Digitizing information bar** appears at the bottom of the map canvas:
 
-When you switch QField to **Digitize Mode**, a **Digitizing information bar** appears at the bottom of the map canvas:
-
-- **Active Layer Combobox:** Displays the active layer where your newly digitized features will be saved. Tap on the combobox to quickly switch to a different editable layer without opening the **Side Dashboard**.
+- The **Active Layer Combobox** displays the active layer where your newly digitized features will be saved.
+Tap on the combobox to quickly switch to a different editable layer without opening the **Side Dashboard** (:material-menu:).
 
 !![](../../assets/images/digitizing_layer_information_overlay.png)
 
 !!! Workflow
-    1. Open the **Side Dashboard** and tap the pencil icon (<span style="color:green">:material-pen:</span>) to switch to **Digitize Mode**.
+    1. Open the **Side Dashboard** (:material-menu:) and tap (<span style="color:green">:material-pen:</span>) to switch to **Digitize Mode**.
     2. Check that the **Digitizing information bar** displays the layer you want to add features to.
     3. (Optional) Tap the combobox in the information bar to switch to another editable layer before digitizing.
 
@@ -27,7 +26,7 @@ When you switch QField to **Digitize Mode**, a **Digitizing information bar** ap
 ### Adding Point Objects
 
 !!! Workflow
-    1. Move the map crosshair to the target location where you want to add the point.
+    1. Move the :material-crosshairs-gps: to the target location where you want to add the point.
     2. Tap <span style="color:green">:material-plus-circle:</span> in the lower-right corner to create the point feature.
         (Optional) Enable **Lock to position** in the GNSS menu to snap the crosshair directly to your current GNSS location.
 
@@ -38,9 +37,9 @@ When you switch QField to **Digitize Mode**, a **Digitizing information bar** ap
 ### Adding Line or Polygon Objects
 
 !!! Workflow
-    1. Move the map crosshair to the starting position of the line or polygon.
+    1. Move the :material-crosshairs-gps: to the starting position of the line or polygon.
     2. Tap <span style="color:green">**:material-plus-circle:**</span> in the lower-right corner to place the first vertex.
-    3. Pan the map crosshair to each subsequent vertex position and tap <span style="color:green">**:material-plus-circle:**</span> to add vertices.
+    3. Pan the :material-crosshairs-gps: to each subsequent vertex position and tap <span style="color:green">**:material-plus-circle:**</span> to add vertices.
     4. (Optional) Tap <span style="color:red">**:material-minus:**</span> to undo the last added vertex.
     5. Tap <span style="color:green">**:material-check:**</span> to finish digitizing the geometry (requires at least 2 vertices for lines and 3 vertices for polygons).
     6. (Optional) Tap the red <span style="color:red">**X**</span> to cancel creating the feature.
@@ -55,11 +54,11 @@ You can configure hardware and touch shortcuts to speed up your field data colle
 - **Allow finger tap on canvas to add vertices:** Tap directly anywhere on the map canvas to place vertices instead of using the crosshair button.
 
 !!! Workflow
-    1. Open the **Side Dashboard**.
-    2. Tap the **3-dotted menu (⋮)** at the top right and select **Settings > General**.
+    1. Open the **Side Dashboard** (:material-menu:).
+    2. Tap on :material-dots-vertical: at the top right and select *Settings > General*.
     3. Toggle **Use volume keys to digitize** or **Allow finger tap on canvas to add vertices**.
 
-    !![](../../assets/images/activate-digitize-with-volumen-keys.png)
+    !![](../../assets/images/activate-digitize-with-volumen-keys.png,500px)
 
 ### Attribute Form
 
@@ -71,7 +70,7 @@ See [here](../../how-to/project-setup/attributes-form.md) how to configure your 
 
 !!! Workflow
     1. Open the feature attribute form.
-    2. Tap the **3-dotted menu (⋮)** next to the target attribute field.
+    2. Tap on :material-dots-vertical: next to the target attribute field.
     3. Choose from the available field actions:
         - **Copy**
         - **Paste**
@@ -104,15 +103,15 @@ To reuse attribute values across consecutive new features, tap the pin icon (<sp
 ## Editing Existing Geometries
 
 !!! Workflow
-    1. Switch to **Digitize Mode** by opening the **Side Dashboard** and tapping <span style="color:green">:material-pen:</span>.
+    1. Switch to **Digitize Mode** by opening the **Side Dashboard** :material-menu: and tapping <span style="color:green">:material-pen:</span>.
     2. Tap the existing feature on the map canvas to identify it.
-    3. Open the feature form and tap the **Edit Geometry** button.
-    4. Select a geometry editing tool from the bottom toolbar:
-        - **Vertex Editor Tool:** Move, add, or delete individual vertices on existing geometries.
-        - **Split Tool:** Split a line or polygon feature into two separate features inheriting the original attributes.
-        - **Reshape Tool:** Modify line or polygon boundaries by drawing a reshaping line across or along the feature.
-        - **Eraser Tool:** Erase parts of a polygon or carve holes inside an existing geometry.
-        - **Ring Tool:** Create an interior ring (donut hole) inside a polygon, with an option to fill the hole with a new polygon feature.
+    3. Open the feature form and tap on :material-vector-polyline-edit:.
+    4. Select a geometry editing tool by clicking on :material-dots-horizontal:
+        - **Vertex Editor Tool (:material-vector-point=select:):** Move, add, or delete individual vertices on existing geometries.
+        - **Split Tool (:material-content-cut:):** Split a line or polygon feature into two separate features inheriting the original attributes.
+        - **Reshape Tool (:material-arrange-bring-forward:):** Modify line or polygon boundaries by drawing a reshaping line across or along the feature.
+        - **Eraser Tool (:material-eraser:):** Erase parts of a polygon or carve holes inside an existing geometry.
+        - **Ring Tool :** Create an interior ring (donut hole) inside a polygon, with an option to fill the hole with a new polygon feature.
 
 ### Editor Tool
 
@@ -142,7 +141,7 @@ Combine multiple selected features on the same layer into a single merged geomet
     1. Tap a feature on the map canvas to identify it.
     2. Long-press the feature in the identification list to enter multi-selection mode.
     3. Tap additional features to add them to your selection.
-    4. Tap the **3-dotted menu (⋮)** in the top-right corner and select **Merge Selected Features**.
+    4. Tap on :material-dots-vertical: in the top-right corner and select **Merge Selected Features**.
 
     !![Multi-Select](../../assets/images/multi-select-actions.png)
 
@@ -150,17 +149,19 @@ Combine multiple selected features on the same layer into a single merged geomet
 
 When using a stylus or mouse on line or polygon layers, QField supports freehand drawing to create or reshape geometries smoothly.
 
-Freehand digitizing is toggled via the freehand toolbar button, which appears automatically in **Digitize Mode** when a stylus pen or mouse hovers over the map canvas while a line or polygon layer is active.
+!!! Workflow
 
-![type:video](../../assets/videos/freehand-digitizing.mp4)<!-- markdown-link-check-disable-line -->
+    1. Switch to **Digitizing Mode** <span style="color:green">:material-pen:</span>.
+    2. Enable the free-hand mode by tapping on :material-draw:.
+    ![type:video](../../assets/videos/freehand-digitizing.mp4)<!-- markdown-link-check-disable-line -->
 
 ## Snapping
 
-Enable snapping in **Digitize Mode** to align new vertices precisely to existing feature vertices or segments.
+Enable snapping (:material-magnet:)  in **Digitize Mode** to align new vertices precisely to existing feature vertices or segments.
 
 !!! Workflow
-    1. Switch to **Digitize Mode** to reveal the expandable digitizing options button (:material-pen:) in the top-left corner below the **Side Dashboard** button.
-    2. Tap :material-pen: and toggle the snapping icon (:material-horseshoe:) before placing your first vertex or editing a geometry.
+    1. Switch to **Digitize Mode** <span style="color:green">:material-pen:</span> to reveal the expandable digitizing options button (:material-pen: + :material-cog:) in the top-left corner below the **Side Dashboard** button.
+    2. Toggle the snapping icon (:material-magnet:) before placing your first vertex or editing a geometry.
 
     !![Snapping](../../assets/images/snapping.png)
 
@@ -173,8 +174,8 @@ Enable snapping in **Digitize Mode** to align new vertices precisely to existing
 Constrain line and polygon segments to predefined angles while digitizing.
 
 !!! Workflow
-    1. Switch to **Digitize Mode** and start adding a line or polygon feature (:material-plus-circle:).
-    2. Tap the expandable digitizing options button (:material-pen:) in the top-left corner and long-press the **Angle Symbol**.
+    1. Switch to **Digitize Mode** <span style="color:green">:material-pen:</span> and start adding a line or polygon feature (:material-plus-circle:).
+    2. Tap on (:material-pen: + :material-cog:) at the top-left corner and long-press the :material-angle-acute:.
     3. Select a predefined angle (`10°`, `15°`, `30°`, `45°`, or `90°`) and tap it to activate angle snapping.
     QField maintains the angle lock relative to the previous segment across subsequent vertices.
 
@@ -189,7 +190,6 @@ When topological editing is enabled in your QGIS project, moving shared vertices
 The specific topological editing rules must be set in the [QGIS project](../../how-to/data-collection/digitize.md#topological-editing).
 
 ## Editing Multiple Attributes
-:material-tablet: Fieldwork
 
 Update attribute values across multiple features simultaneously.
 
@@ -201,7 +201,6 @@ Update attribute values across multiple features simultaneously.
     ![type:video](../../assets/videos/multi_editor.webm)
 
 ## Copy, Cut, and Paste
-:material-tablet: Fieldwork
 
 Copy or cut features and paste them into the same layer or a different target layer regardless of geometry type.
 QField automatically maps values between fields with matching attribute names while leaving unmatched fields blank.
@@ -209,7 +208,6 @@ QField automatically maps values between fields with matching attribute names wh
 ![type:video](../../assets/videos/copy_paste.webm)
 
 ## Delete Features
-:material-tablet: Fieldwork
 
 !!! Workflow
     1. Select one or more features by opening a feature attribute form or using multi-selection in the identification list.

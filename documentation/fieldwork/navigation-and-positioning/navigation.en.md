@@ -16,33 +16,33 @@ Of course, if you want to navigate to a target, your localization must be turned
 
     **Option 1 - Through the map canvas:**
 
-    1. Long-press on your target destination and select **Set as Destination** in the pop-up window.
+    1. Long-press on your target destination and select **Set as Destination** (:material-flag-outline:)in the pop-up window.
     !![](../../assets/images/navigation-add-from-touch.png)
 
     **Option 2 - Search Bar / Feature Search:**
 
-    1. When opening the search bar, you can search for:
+    1. When opening the search bar (:material-magnify:), you can search for:
         - Objects within your layers.
         - Specific Coordinates.
-    2. Click on the purple flag, next to the resulting option(s).
+    2. Tap on the <span style="color:purple">:material-flag:</span>, next to the resulting option(s).
     !![](../../assets/images/navigation-search-bar.png)
 
     **Option 3 - Feature Form Menu:**
 
-    1. Click on the object, you want to navigate to.
-    2. Open the **3-dotted menu** and select **Set Feature as Destination**
+    1. Tap on the object, you want to navigate to.
+    2. Tap on :material-dots-vertical: and select **Set Feature as Destination**
     !![](../../assets/images/navigation-destination-feature-form.png)
 
     **Option 4 - Complex Shape Navigation:**
 
     You may want to navigate to an object, with a complex geometry.
-    QField lets you select to the specific corner you want to navigate to.
+    QField lets you select the specific corner you want to navigate to.
 
-    1. Click on the object, you want to navigate to.
-    2. Open the **3-dotted menu** and select **Set Feature as Destination**
+    1. Tap on the object, you want to navigate to.
+    2. Tap on :material-dots-vertical: and select **Set Feature as Destination**
     ![type:video](../../assets/videos/navigation-polygon.mp4)
 
-    The **Navigation panel** will open and the :material-arrow-left: and :material-arrow-right: allow you to switch between the different corners.
+    The **Navigation panel** will open and the :material-arrow-left: and :material-arrow-right: allows you to switch between the different corners.
 
 ## Terminating navigation
 
@@ -56,7 +56,7 @@ Of course, if you want to navigate to a target, your localization must be turned
     **Option 2 - Through the Destination Marker:**
 
     1. Tap or Long-Press on the **Destination Marker**
-    2. Tap on the **Rubbish Bin** to clear the destination.
+    2. Tap on the :material-trash-can-outline: to clear the destination.
 
 ## Recenter to destination
 
@@ -92,7 +92,7 @@ If you need a more precise way of directing to your target, you can enable the *
 
     **Option 2 - Through the Destination Marker:**
 
-    1. Tap or Long-Press on the **Destination Marker**
+    1. Tap or Long-Press on the **Destination Marker** <span style="color:purple">:material-flag:</span>
     2. Tap on the **Spiral** to enable the **Precise View Panel**.
     ![type:video](../../assets/videos/navigation-precise-view.webm)
 
@@ -118,16 +118,13 @@ When you get closer to the destination, the number of **Pings** will increase, p
 
     You can modify the precision threshold and enable the audio feedback from a configuration menu.
 
-    1. To open it, tap the **Setting button (☰)** located in the header of the navigation panel.
+    1. To open it, tap on :octicons-sliders-24: located in the header of the navigation panel.
     !![](../../assets/images/navigation_setting_available_options.png)
-
-Within this menu, you can configure:
-
-- **Audio proximity feedback:** Toggle the acoustic proximity pings on or off.
-- **Rotate view:** Toggle whether the entire precision dial rotates dynamically. When unchecked, the dial locks into a static **North-Up** orientation.
-- **Rotation source:** Choose the sensor input used when *Rotate view* is enabled:
-    - *Compass:* The dial rotates dynamically using your device's internal magnetic compass.
-    - *Movement:* The dial uses GNSS-derived heading calculations. This orientation method is gated at a minimum speed threshold of **0.8 km/h** to filter out stationary noise and jitter. When you stand still, the dial freezes cleanly at your last valid heading. Devices lacking native speed tracking data automatically fall back to standard heading validity flags.
-- **Precision Picker:** You can choose your position threshold.
-
-![type:video](../../assets/videos/navigation_overview.mp4)
+    Within this menu, you can configure:
+        - **Audio proximity feedback:** Toggle the acoustic proximity pings on or off.
+        - **Rotate view:** Toggle whether the entire precision dial rotates dynamically. When unchecked, the dial locks into a static **North-Up** orientation.
+        - **Rotation source:** Choose the sensor input used when *Rotate view* is enabled:
+        - *Compass:* The dial rotates dynamically using your device's internal magnetic compass.
+        - *Movement:* The dial uses GNSS-derived heading calculations. This orientation method is gated at a minimum speed threshold of **0.8 km/h** to filter out stationary noise and jitter. When you stand still, the dial freezes cleanly at your last valid heading. Devices lacking native speed tracking data automatically fall back to standard heading validity flags.
+        - **Precision Picker:** You can choose your position threshold.
+        ![type:video](../../assets/videos/navigation_overview.mp4)

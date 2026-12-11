@@ -19,7 +19,7 @@ When you open a project or dataset in QField, a **Default collection** is automa
 Organize field notes by theme, task, or survey day by creating multiple markup collections:
 
 !!! Workflow
-    1. Open the **Side Dashboard** and switch to **Digitize Mode** (<span style="color:green">:material-pen:</span>).
+    1. Open the **Side Dashboard** (:material-menu:)  and switch to **Digitize Mode** (<span style="color:green">:material-pen:</span>).
     2. In the **Markups** section above the layer legend, tap **Create New Collection**.
     3. Enter a name for your collection and tap **OK**.
     4. The new collection becomes the active target for drawing markups.
@@ -44,9 +44,9 @@ Long-press (or double-tap) a collection name in the **Markups** list to open its
 Markups are drawn freehand on the map canvas using your finger, a stylus, or a mouse.
 
 !!! Workflow
-    1. Open the **Side Dashboard** and tap the pencil icon (<span style="color:green">:material-pen:</span>) to enter **Digitize Mode**.
+    1. Open the **Side Dashboard** (:material-menu:) and tap the pencil icon (<span style="color:green">:material-pen:</span>) to enter **Digitize Mode**.
     2. Select a markup collection as your active target using either method:
-        - Tap a collection under the **Markups** section in the **Side Dashboard**.
+        - Tap a collection under the **Markups** section in the **Side Dashboard** (:material-menu:).
         - Tap the active layer combobox in the **Digitizing information bar** at the bottom of the screen and select a collection under the **Markups** group.
     3. In the **Markup Toolbar** at the bottom right of the canvas, tap one of the five color swatches (red, blue, green, purple, or orange) to activate drawing.
     4. Tap or draw directly on the map canvas to create a markup item.
@@ -82,7 +82,7 @@ Markup items behave like map features and can be inspected and updated after cre
 
         !![](../../assets/images/markups-editing-colors.png,800px)
 
-    3. To reposition a markup item, select it in the identification list, open the **3-dotted menu (⋮)**, and choose **Move Selected Feature(s)** (or **Delete Feature(s)** to remove it).
+    3. To reposition a markup item, select it in the identification list, tap on :material-dots-vertical:, and choose **Move Selected Feature(s)** (or **Delete Feature(s)** to remove it).
 
         !![](../../assets/images/markups-actions.png,350px)
 

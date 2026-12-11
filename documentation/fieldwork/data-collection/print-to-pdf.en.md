@@ -14,7 +14,7 @@ You can print all your objects from the **Side Dashboard** or use the ones that 
 
 !!! Workflow
 
-    1. Open the **Side Dashboard**
+    1. Open the **Side Dashboard** :material-menu:
     2. Tap on the :material-printer:
     !![](../../assets/images/print_menu.png)
     3. Select the desired Layout.
@@ -27,6 +27,6 @@ You can print all your objects from the **Side Dashboard** or use the ones that 
 
     1. Tap on an object and long-press on it to select it.
     2. Add all objects to your selection.
-    3. Open the **3-dotted menu (⋮)**
+    3. Tap on :material-dots-vertical:
     4. Tap on **Print Atlas Feature(s) to PDF**.
     !![](../../assets/images/print_atlas_menu.png)
