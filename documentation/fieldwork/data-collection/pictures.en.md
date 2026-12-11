@@ -31,7 +31,7 @@ Once a photo is captured, a preview screen allows you to inspect and manually ad
 A floating toolbar above the capture button offers the following quick edits:
 
 - **Rotate Counter-Clockwise (:material-rotate-left:):** Rotates the photo 90° to the left.
-- **Mirror / Reflect:** Flips the photo horizontally.
+- **Mirror /  (:material-flip-horizontal:):** Flips the photo horizontally.
 - **Rotate Clockwise (:material-rotate-right:):** Rotates the photo 90° to the right.
 
 Any rotation or reflection applied during preview is permanently applied to the final saved JPEG image alongside any active image stamps or EXIF metadata.

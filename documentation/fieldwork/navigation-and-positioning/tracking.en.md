@@ -27,17 +27,17 @@ This keeps your track clean by ignoring movement when you are stationary.
 
     **Option 1: Through the Side Dashboard**
 
-    1. Open the **Side Dashboard** and long-press on the layer which you want to use for tracking.
-    2. Tap **Setup tracking** and a new window will appear showing the configuration settings.
+    1. Open the **Side Dashboard** :material-menu: and long-press on the layer which you want to use for tracking.
+    2. Tap **Setup tracking :material-walk: and a new window will appear showing the configuration settings.
 
         !![](../../assets/images/tracking-layer-properties.png)
 
     3. Tap the **Start tracking** button to begin the tracking.
     4. Enter the attributes for the feature(s) about to be created and tap the :material-check:.
-    Once a tracking session is set up, a badge :material-head: appears in the **Side Dashboard** next to the tracked layers.
+    Once a tracking session is set up, a badge :material-walk: appears in the **Side Dashboard** next to the tracked layers.
     !![](../../assets/images/tracking-badge.png)
     During a tracking session, a rubberband line appears on the map to visualize the recorded path.
-    5. Once finished open the **Side Dashboard** and long-press on the layer's tracking badge you want to stop.
+    5. Once finished open the **Side Dashboard :material-menu: and long-press on the layer you want to stop.
     6. Tap **Stop tracking** to finish the session.
 
 
@@ -50,7 +50,7 @@ This keeps your track clean by ignoring movement when you are stationary.
 
         !![](../../assets/images/pie-menu-tracking.png,250px)
 
-    3. Choose the **Tracking** icon (small walking figure).
+    3. Tap on :material-walk:.
     4. Enter the attributes for the feature(s) about to be created and tap the :material-check:.
 
 ## General and additional settings
@@ -78,4 +78,5 @@ This allows you to simply continue across app restarts.
 ## Automatic tracking session
 
 If your project was configured in such a way, tracking will automatically start when you open the project.
-You should see this in the **Side Dashboard**.
+You should see this in the **Side Dashboard** :material-menu:.
+See [here](../../how-to/navigation-and-positioning/tracking.md#automatic-tracking-session) how to configure this in QGIS.

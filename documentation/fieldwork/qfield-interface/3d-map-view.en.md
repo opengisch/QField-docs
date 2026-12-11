@@ -13,10 +13,9 @@ By utilizing elevation data, the existing features will be placed on top of the 
 
 !!! Workflow
 
-    1. Open the **Side Dashboard Panel**
-    2. At the top tap on **3D**
+    1. Open the **Side Dashboard** :material-menu:
+    2. At the top tap on :material-video-3d-variant:
     ![type:video](../../assets/videos/3D_Map_View.mp4)
-
 
 ## Navigating the 3D view
 
@@ -29,9 +28,9 @@ Depending on your device, you can interact with the 3D extent in the following w
 
     **Changing Map Extent:**
 
-    1. Enable the 3D Mode.
+    1. Enable the :material-video-3d-variant:.
     2. By default the map extent will be the equivalent to your last 2D View.
-    3. Tap on the **4-arrowed** button on the top left of the screen.
+    3. Tap on the :material-arrow-expand-all: button on the top left of the screen.
     4. Once activated, use your fingers to change the extent or zoom in and out.
 
     **Center on Location:** If you have GNSS (GPS) positioning active, you can tap on your blue location marker directly in the 3D scene to instantly snap and center the camera on your current physical location.
