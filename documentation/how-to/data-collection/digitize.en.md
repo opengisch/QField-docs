@@ -16,7 +16,7 @@ New features, new points can be snapped to existing geometries.
 
 There is multiple ways in which new points can be snapped:
 
-- **Snaping types**
+- **Snapping types**
     - To nodes of existing geometries.
     - To segments of existing geometries.
     - To nodes and segments of existing geometries.
