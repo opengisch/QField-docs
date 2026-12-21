@@ -319,6 +319,11 @@ Examples of constraint expressions:
     "identifier" IS NOT NULL
     ```
 
+!!! Note
+    When a layer uses the **"Drag and drop designer"**, QField only checks the constraints of fields placed in the form layout.
+    A constraint on a field left out of the layout is never evaluated, so its description is never shown.
+    To keep a constraint on a field you do not want to show, add the field to the layout and set its widget type to **Hidden**.
+
 ## Define Default Values
 
 Configure default values to pre-fill attribute forms when digitizing new features.
